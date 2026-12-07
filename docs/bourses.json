@@ -1,0 +1,995 @@
+{
+ "meta": {
+  "schema": 1,
+  "maj": ""
+ },
+ "bourses": [
+  {
+   "id": "csc",
+   "n": "Chinese Government Scholarship (CSC)",
+   "c": "CN",
+   "dest": [
+    "CN"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, logement, allocation mensuelle et assurance santé généralement pris en charge.",
+    "el": "Limites d'âge selon le niveau, bon dossier académique, bonne santé. Plusieurs voies de candidature (ambassade, universités)."
+   },
+   "en": {
+    "cov": "Tuition, housing, monthly stipend and health insurance are usually covered.",
+    "el": "Age limits depend on the level, solid academic record, good health. Several application routes (embassy, universities)."
+   },
+   "w": {
+    "fr": "Souvent de janvier à avril",
+    "en": "Usually January to April"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "project",
+    "recs",
+    "medical",
+    "language",
+    "police",
+    "photo"
+   ],
+   "url": "https://www.campuschina.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "chev",
+   "n": "Chevening Scholarships",
+   "c": "GB",
+   "dest": [
+    "GB"
+   ],
+   "lv": [
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation de vie, billet d'avion et frais annexes pris en charge.",
+    "el": "Au moins 2 ans d'expérience professionnelle et engagement à rentrer dans ton pays après le master. Vérifie que le Cameroun est dans la liste des pays éligibles."
+   },
+   "en": {
+    "cov": "Tuition, living allowance, flights and some extra costs covered.",
+    "el": "At least 2 years of work experience and a commitment to return home after the master's. Check that Cameroon is on the eligible list."
+   },
+   "w": {
+    "fr": "prochaine ouverture habituelle : août (cycle 2027/28 clos en octobre 2026)",
+    "en": "usually reopens in August (2027/28 round closed in October 2026)"
+   },
+   "docs": [
+    "motivation",
+    "recs",
+    "work",
+    "language",
+    "diploma",
+    "passport"
+   ],
+   "url": "https://www.chevening.org",
+   "ver": "",
+   "st": "closed",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "cwm",
+   "n": "Commonwealth Master's Scholarships",
+   "c": "GB",
+   "dest": [
+    "GB"
+   ],
+   "lv": [
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation et billet d'avion généralement couverts.",
+    "el": "Pour les ressortissants de pays du Commonwealth à revenu faible ou intermédiaire ; candidature souvent via un organisme national de nomination. Vérifie les conditions de l'année."
+   },
+   "en": {
+    "cov": "Tuition, stipend and flights are generally covered.",
+    "el": "For citizens of low and middle income Commonwealth countries; application is often through a national nominating body. Check this year's conditions."
+   },
+   "w": {
+    "fr": "prochain appel attendu vers l'automne 2027 (cycle 2027/28 clos le 20 octobre 2026)",
+    "en": "next call expected around autumn 2027 (2027/28 round closed on 20 October 2026)"
+   },
+   "docs": [
+    "diploma",
+    "transcripts",
+    "recs",
+    "motivation",
+    "passport"
+   ],
+   "url": "https://cscuk.fcdo.gov.uk",
+   "ver": "",
+   "st": "closed",
+   "dl": "2026-10-20",
+   "cmr": "check"
+  },
+  {
+   "id": "cwp",
+   "n": "Commonwealth PhD Scholarships",
+   "c": "GB",
+   "dest": [
+    "GB"
+   ],
+   "lv": [
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation et billet d'avion généralement couverts.",
+    "el": "Doctorat au Royaume-Uni pour des ressortissants de pays du Commonwealth éligibles ; candidature souvent via un organisme national de nomination."
+   },
+   "en": {
+    "cov": "Tuition, stipend and flights are generally covered.",
+    "el": "PhD in the UK for citizens of eligible Commonwealth countries; application is often through a national nominating body."
+   },
+   "w": {
+    "fr": "Variable, souvent en automne",
+    "en": "Varies, often in autumn"
+   },
+   "docs": [
+    "diploma",
+    "transcripts",
+    "recs",
+    "project",
+    "motivation",
+    "passport"
+   ],
+   "url": "https://cscuk.fcdo.gov.uk",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "daad",
+   "n": "DAAD Scholarships",
+   "c": "DE",
+   "dest": [
+    "DE"
+   ],
+   "lv": [
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Allocation mensuelle, assurance et frais de voyage selon le programme.",
+    "el": "Programmes variés (master, doctorat, recherche). Conditions et délais propres à chaque programme."
+   },
+   "en": {
+    "cov": "Monthly allowance, insurance and travel costs depending on the programme.",
+    "el": "Many programmes (master's, PhD, research). Conditions and deadlines depend on each programme."
+   },
+   "w": {
+    "fr": "Variable, souvent d'août à octobre selon le programme",
+    "en": "Varies, often August to October depending on the programme"
+   },
+   "docs": [
+    "cv",
+    "motivation",
+    "diploma",
+    "transcripts",
+    "recs",
+    "language",
+    "project",
+    "passport"
+   ],
+   "url": "https://www.daad.de/en/",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "tr",
+   "n": "Türkiye Burslari",
+   "c": "TR",
+   "dest": [
+    "TR"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, logement, allocation mensuelle, assurance, billet d'avion et année de langue turque.",
+    "el": "Ouvert à de nombreux pays ; sélection sur dossier puis entretien."
+   },
+   "en": {
+    "cov": "Tuition, housing, monthly stipend, insurance, flight and a Turkish language year.",
+    "el": "Open to many countries; selection on file then interview."
+   },
+   "w": {
+    "fr": "Souvent janvier–février",
+    "en": "Usually January–February"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "photo",
+    "recs",
+    "project"
+   ],
+   "url": "https://turkiyeburslari.gov.tr",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "fulb",
+   "n": "Fulbright Foreign Student Program",
+   "c": "US",
+   "dest": [
+    "US"
+   ],
+   "lv": [
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation de vie, assurance et voyage généralement couverts.",
+    "el": "Candidature via la commission ou l'ambassade américaine de ton pays ; bon niveau d'anglais requis."
+   },
+   "en": {
+    "cov": "Tuition, living allowance, insurance and travel are generally covered.",
+    "el": "Apply through the Fulbright commission or US embassy in your country; strong English required."
+   },
+   "w": {
+    "fr": "Variable selon le pays (souvent printemps–été pour la rentrée suivante)",
+    "en": "Varies by country (often spring–summer for the following year)"
+   },
+   "docs": [
+    "cv",
+    "motivation",
+    "transcripts",
+    "recs",
+    "language",
+    "project",
+    "passport"
+   ],
+   "url": "https://foreign.fulbrightonline.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "eiff",
+   "n": "Bourse d'excellence Eiffel",
+   "c": "FR",
+   "dest": [
+    "FR"
+   ],
+   "lv": [
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "eng",
+    "bus",
+    "law"
+   ],
+   "fr": {
+    "cov": "Allocation mensuelle, billet d'avion, assurance et aides complémentaires.",
+    "el": "Le dossier est déposé par un établissement français, pas par toi directement. Domaines prioritaires : ingénierie, économie-gestion, droit et sciences politiques."
+   },
+   "en": {
+    "cov": "Monthly allowance, flight, insurance and extra support.",
+    "el": "The application is submitted by a French institution, not by you directly. Priority fields: engineering, economics-management, law and political science."
+   },
+   "w": {
+    "fr": "Dépôt par l'établissement, souvent novembre–janvier",
+    "en": "Submitted by the institution, often November–January"
+   },
+   "docs": [
+    "inst",
+    "cv",
+    "motivation",
+    "transcripts",
+    "diploma",
+    "language"
+   ],
+   "url": "https://www.campusfrance.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "cf",
+   "n": "Bourses du gouvernement français (Campus France)",
+   "c": "FR",
+   "dest": [
+    "FR"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Selon le programme : allocation mensuelle, couverture santé, aide au voyage.",
+    "el": "Procédure via Campus France Cameroun (« Études en France »). Les programmes changent selon l'année."
+   },
+   "en": {
+    "cov": "Depending on the programme: monthly allowance, health cover, travel aid.",
+    "el": "Procedure through Campus France Cameroon (“Études en France”). Programmes change from year to year."
+   },
+   "w": {
+    "fr": "Variable selon le programme",
+    "en": "Varies by programme"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "language",
+    "cv",
+    "motivation"
+   ],
+   "url": "https://www.campusfrance.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "emjm",
+   "n": "Erasmus Mundus Joint Masters",
+   "c": "EU",
+   "dest": [
+    "FR",
+    "DE",
+    "IT",
+    "SE",
+    "NL",
+    "HU"
+   ],
+   "lv": [
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation mensuelle, voyage et assurance pour les bourses complètes.",
+    "el": "Tu candidates directement auprès de chaque master du catalogue ; études dans au moins 2 pays européens."
+   },
+   "en": {
+    "cov": "Tuition, monthly allowance, travel and insurance for full scholarships.",
+    "el": "You apply directly to each master's in the catalogue; studies in at least 2 European countries."
+   },
+   "w": {
+    "fr": "Selon le master, souvent d'octobre à janvier",
+    "en": "Depends on the master's, often October to January"
+   },
+   "docs": [
+    "cv",
+    "motivation",
+    "diploma",
+    "transcripts",
+    "recs",
+    "language",
+    "passport"
+   ],
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "gks",
+   "n": "Global Korea Scholarship (GKS)",
+   "c": "KR",
+   "dest": [
+    "KR"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Billet d'avion, allocation mensuelle, frais d'études, année de coréen et assurance.",
+    "el": "Voie ambassade ou voie université ; limites d'âge et de moyenne selon le niveau."
+   },
+   "en": {
+    "cov": "Flight, monthly allowance, tuition, Korean language year and insurance.",
+    "el": "Embassy route or university route; age and grade limits depend on the level."
+   },
+   "w": {
+    "fr": "Variable : voie ambassade (souvent début d'année) et voie université",
+    "en": "Varies: embassy route (often early in the year) and university route"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "recs",
+    "project",
+    "medical",
+    "language",
+    "photo",
+    "birth"
+   ],
+   "url": "https://www.studyinkorea.go.kr",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "mext",
+   "n": "MEXT Japanese Government Scholarship",
+   "c": "JP",
+   "dest": [
+    "JP"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation mensuelle et billet d'avion.",
+    "el": "Voie ambassade : sélection sur dossier, examens et entretien ; limites d'âge selon le programme."
+   },
+   "en": {
+    "cov": "Tuition, monthly allowance and flight.",
+    "el": "Embassy route: selection on file, exams and interview; age limits depend on the programme."
+   },
+   "w": {
+    "fr": "Voie ambassade : souvent d'avril à juin",
+    "en": "Embassy route: often April to June"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "recs",
+    "project",
+    "medical",
+    "photo",
+    "language"
+   ],
+   "url": "https://www.studyinjapan.go.jp/en/",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "sh",
+   "n": "Stipendium Hungaricum",
+   "c": "HU",
+   "dest": [
+    "HU"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, logement ou aide au logement, allocation mensuelle et assurance.",
+    "el": "Vérifie que le Cameroun fait partie des pays partenaires pour l'année ; candidature via la plateforme officielle."
+   },
+   "en": {
+    "cov": "Tuition, housing or housing aid, monthly allowance and insurance.",
+    "el": "Check that Cameroon is a partner country for the year; apply through the official platform."
+   },
+   "w": {
+    "fr": "Souvent décembre–janvier",
+    "en": "Usually December–January"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "language",
+    "motivation",
+    "medical",
+    "photo",
+    "cv"
+   ],
+   "url": "https://stipendiumhungaricum.hu",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "si",
+   "n": "Swedish Institute Scholarships for Global Professionals",
+   "c": "SE",
+   "dest": [
+    "SE"
+   ],
+   "lv": [
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation de vie, assurance et voyage.",
+    "el": "Profil de leader avec expérience professionnelle ; vérifie que ton pays est éligible."
+   },
+   "en": {
+    "cov": "Tuition, living allowance, insurance and travel.",
+    "el": "Leadership profile with work experience; check that your country is eligible."
+   },
+   "w": {
+    "fr": "Souvent d'octobre à décembre",
+    "en": "Usually October to December"
+   },
+   "docs": [
+    "cv",
+    "motivation",
+    "diploma",
+    "transcripts",
+    "recs",
+    "work",
+    "language",
+    "passport"
+   ],
+   "url": "https://si.se/en/apply/scholarships/",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "mcf",
+   "n": "Mastercard Foundation Scholars Program",
+   "c": "AF",
+   "dest": [
+    "AF",
+    "CA",
+    "ZA"
+   ],
+   "lv": [
+    "bachelor",
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Bourse complète via des universités partenaires, avec accompagnement et programme de leadership.",
+    "el": "Pour de jeunes Africains talentueux avec besoin financier ; chaque université partenaire a son propre calendrier."
+   },
+   "en": {
+    "cov": "Full scholarship through partner universities, with mentoring and a leadership programme.",
+    "el": "For talented young Africans with financial need; each partner university has its own calendar."
+   },
+   "w": {
+    "fr": "Variable selon l'université partenaire",
+    "en": "Varies by partner university"
+   },
+   "docs": [
+    "transcripts",
+    "motivation",
+    "recs",
+    "cv",
+    "passport"
+   ],
+   "url": "https://mastercardfdn.org/all/scholars/",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "gates",
+   "n": "Gates Cambridge Scholarship",
+   "c": "GB",
+   "dest": [
+    "GB"
+   ],
+   "lv": [
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, allocation de vie et voyage ; bourse très compétitive.",
+    "el": "Pour étudier à l'Université de Cambridge ; très sélectif ; une admission est nécessaire."
+   },
+   "en": {
+    "cov": "Tuition, living allowance and travel; very competitive.",
+    "el": "To study at the University of Cambridge; highly selective; admission is required."
+   },
+   "w": {
+    "fr": "Souvent d'octobre à décembre",
+    "en": "Usually October to December"
+   },
+   "docs": [
+    "cv",
+    "transcripts",
+    "recs",
+    "project",
+    "motivation",
+    "language",
+    "diploma"
+   ],
+   "url": "https://www.gatescambridge.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "it",
+   "n": "Bourses du gouvernement italien",
+   "c": "IT",
+   "dest": [
+    "IT"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Allocation mensuelle et exonération de frais selon le programme.",
+    "el": "Pour étudiants étrangers ; les niveaux ouverts et les conditions changent chaque année."
+   },
+   "en": {
+    "cov": "Monthly allowance and fee waiver depending on the programme.",
+    "el": "For foreign students; open levels and conditions change every year."
+   },
+   "w": {
+    "fr": "Variable, souvent début d'année",
+    "en": "Varies, often early in the year"
+   },
+   "docs": [
+    "diploma",
+    "transcripts",
+    "language",
+    "motivation",
+    "passport",
+    "cv"
+   ],
+   "url": "https://studyinitaly.esteri.it",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "ru",
+   "n": "Bourse du gouvernement russe (quotas)",
+   "c": "RU",
+   "dest": [
+    "RU"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Études gratuites et allocation selon le programme.",
+    "el": "Candidature via la plateforme officielle. Vérifie l'actualité et les conseils de voyage avant de t'engager."
+   },
+   "en": {
+    "cov": "Free tuition and allowance depending on the programme.",
+    "el": "Apply through the official platform. Check current news and travel advice before committing."
+   },
+   "w": {
+    "fr": "Souvent de novembre à février",
+    "en": "Usually November to February"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "medical",
+    "photo",
+    "motivation"
+   ],
+   "url": "https://education-in-russia.com",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "ma",
+   "n": "Bourses AMCI (Maroc)",
+   "c": "MA",
+   "dest": [
+    "MA"
+   ],
+   "lv": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Allocation mensuelle et prise en charge des études selon le programme.",
+    "el": "Destinées aux étudiants africains ; candidature via l'ambassade du Maroc dans ton pays."
+   },
+   "en": {
+    "cov": "Monthly allowance and study costs depending on the programme.",
+    "el": "For African students; apply through the Moroccan embassy in your country."
+   },
+   "w": {
+    "fr": "Variable, souvent l'été",
+    "en": "Varies, often in summer"
+   },
+   "docs": [
+    "passport",
+    "diploma",
+    "transcripts",
+    "birth",
+    "medical",
+    "photo"
+   ],
+   "url": "https://www.amci.ma",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "van",
+   "n": "Vanier Canada Graduate Scholarships",
+   "c": "CA",
+   "dest": [
+    "CA"
+   ],
+   "lv": [
+    "phd"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Environ 50 000 $ CAD par an pendant 3 ans (montant à confirmer).",
+    "el": "Doctorat au Canada ; tu dois être nommé(e) par une université canadienne."
+   },
+   "en": {
+    "cov": "About CAD 50,000 per year for 3 years (amount to be confirmed).",
+    "el": "PhD in Canada; you must be nominated by a Canadian university."
+   },
+   "w": {
+    "fr": "Nomination par l'université, souvent septembre–octobre",
+    "en": "Nomination by the university, often September–October"
+   },
+   "docs": [
+    "inst",
+    "cv",
+    "project",
+    "recs",
+    "transcripts"
+   ],
+   "url": "https://vanier.gc.ca",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "pear",
+   "n": "Lester B. Pearson International Scholarship",
+   "c": "CA",
+   "dest": [
+    "CA"
+   ],
+   "lv": [
+    "bachelor"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, livres, hébergement et aide complémentaire pendant 4 ans.",
+    "el": "Nomination par ton lycée ; excellence académique et leadership ; Université de Toronto."
+   },
+   "en": {
+    "cov": "Tuition, books, housing and extra support for 4 years.",
+    "el": "Nominated by your school; academic excellence and leadership; University of Toronto."
+   },
+   "w": {
+    "fr": "Nomination par l'école, souvent novembre–janvier",
+    "en": "Nomination by the school, often November–January"
+   },
+   "docs": [
+    "inst",
+    "transcripts",
+    "motivation",
+    "recs",
+    "language"
+   ],
+   "url": "https://future.utoronto.ca/pearson/",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "mand",
+   "n": "Mandela Rhodes Scholarship",
+   "c": "ZA",
+   "dest": [
+    "ZA"
+   ],
+   "lv": [
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Frais d'études, hébergement, allocation et programme de leadership.",
+    "el": "Pour jeunes Africains diplômés, études de troisième cycle en Afrique du Sud ; leadership et engagement."
+   },
+   "en": {
+    "cov": "Tuition, accommodation, allowance and leadership programme.",
+    "el": "For young African graduates, postgraduate study in South Africa; leadership and commitment."
+   },
+   "w": {
+    "fr": "Souvent d'avril à septembre",
+    "en": "Usually April to September"
+   },
+   "docs": [
+    "cv",
+    "motivation",
+    "transcripts",
+    "recs",
+    "passport"
+   ],
+   "url": "https://www.mandelarhodes.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "pau",
+   "n": "Pan African University (PAU)",
+   "c": "AF",
+   "dest": [
+    "AF",
+    "CM"
+   ],
+   "lv": [
+    "master",
+    "phd"
+   ],
+   "fl": [
+    "sci",
+    "eng",
+    "agri",
+    "hum",
+    "law"
+   ],
+   "fr": {
+    "cov": "Bourse d'études et allocation dans l'un des instituts de l'Union africaine, dont un à Yaoundé.",
+    "el": "Les instituts couvrent des domaines précis (sciences, gouvernance et sciences humaines, eau et énergie…)."
+   },
+   "en": {
+    "cov": "Scholarship and allowance at one of the African Union institutes, including one in Yaoundé.",
+    "el": "Institutes cover specific fields (sciences, governance and humanities, water and energy…)."
+   },
+   "w": {
+    "fr": "Variable, souvent début d'année",
+    "en": "Varies, often early in the year"
+   },
+   "docs": [
+    "cv",
+    "motivation",
+    "diploma",
+    "transcripts",
+    "recs",
+    "project",
+    "passport",
+    "birth"
+   ],
+   "url": "https://pau-au.africa",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  },
+  {
+   "id": "hol",
+   "n": "Holland Scholarship",
+   "c": "NL",
+   "dest": [
+    "NL"
+   ],
+   "lv": [
+    "bachelor",
+    "master"
+   ],
+   "fl": [
+    "all"
+   ],
+   "fr": {
+    "cov": "Aide financière unique (montant limité) accordée par l'établissement néerlandais.",
+    "el": "Pour étudiants hors Espace économique européen ; à demander auprès de l'université choisie."
+   },
+   "en": {
+    "cov": "One-off financial aid (limited amount) granted by the Dutch institution.",
+    "el": "For students from outside the European Economic Area; apply through your chosen university."
+   },
+   "w": {
+    "fr": "Souvent février–mai",
+    "en": "Usually February–May"
+   },
+   "docs": [
+    "inst",
+    "transcripts",
+    "language",
+    "passport"
+   ],
+   "url": "https://www.studyinnl.org",
+   "ver": "",
+   "st": "unknown",
+   "dl": null,
+   "cmr": "check"
+  }
+ ]
+}

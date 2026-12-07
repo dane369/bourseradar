@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f3d3e">
+<title>BourseRadar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<style>
+:root{--bg:#faf6ee;--ink:#14231f;--muted:#5b6b65;--g:#0f3d3e;--g2:#17595a;--a:#f2a900;--card:#fff;--line:#e6dfcf;--bad:#b3261e;--ok:#1b7a4b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.15;margin:0 0 .45em;letter-spacing:-.01em}
+h1{font-size:31px}h2{font-size:23px}h3{font-size:18px}
+p{margin:0 0 .8em}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 120px}
+.top{position:sticky;top:0;z-index:20;background:var(--g);color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.brand svg{width:28px;height:28px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.45);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:7px 13px;font:600 13px system-ui;cursor:pointer}
+.lang button.on{background:var(--a);color:#2a1d00}
+.hero{padding:10px 0 6px}
+.hero p{color:var(--muted);font-size:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 12px}
+.form label{display:block;font-weight:600;margin:14px 0 6px}
+.form label:first-child{margin-top:0}
+input[type=text],input:not([type]),input[type=tel],select{width:100%;font:16px system-ui;padding:13px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--g2);border-color:var(--g2)}
+small{color:var(--muted);display:block;margin-top:4px;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font:15px system-ui;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400!important;font-size:14px;margin-top:16px!important}
+.chk input{width:22px;height:22px;margin-top:2px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--a);color:#2a1d00;border:0;border-radius:14px;padding:14px 20px;font:700 16px system-ui;cursor:pointer;text-decoration:none;width:100%}
+.btn.sm{width:auto;padding:9px 14px;font-size:14px;border-radius:10px}
+.btn.ghost{background:transparent;border:1.5px solid currentColor;color:var(--g)}
+.btn.dark{background:var(--g);color:#fff}
+.err{color:var(--bad);font-weight:600;margin-top:12px;min-height:1px}
+.ban{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:15px}
+.ban.trial{background:#fff3cf;border:1px solid #f0d27a}
+.ban.sub{background:#dff3e7;border:1px solid #a8d9bb}
+.ban.exp{background:#fde4e1;border:1px solid #f1b5af;flex-direction:column;align-items:stretch}
+.sec{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:20px 0 8px}
+.sch{padding:0;overflow:hidden}
+.sch-h{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 16px;cursor:pointer;font:inherit;color:inherit}
+.sch-t{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.sch-t b{font-size:17px;line-height:1.25}
+.score{flex:none;background:var(--g);color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700}
+.score.lo{background:#8a9a94}
+.meta{color:var(--muted);font-size:14px;margin-top:4px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{background:#eef3f0;color:var(--g);border-radius:8px;padding:2px 8px;font-size:12px;font-weight:600}
+.det{border-top:1px dashed var(--line);padding:14px 16px;background:#fcfbf7}
+.det h4{margin:12px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.det h4:first-child{margin-top:0}
+.det p{margin:0}
+.docs label{display:flex;gap:10px;align-items:center;padding:5px 0;font-size:15px}
+.docs input{width:20px;height:20px}
+.lock{color:var(--bad);font-weight:600;font-size:14px;margin-top:8px}
+.ver{font-size:12.5px;color:var(--muted);margin-top:10px}
+.ver.okc{color:#0b6b3a;font-weight:600}.ver.bad{color:#a4161a}
+.tag.cm{background:#e3f4e8;color:#0b6b3a}.meta b{color:#222}
+.foot{margin-top:24px;font-size:13.5px;color:var(--muted)}
+.foot .tip{background:#fff3cf;border-radius:12px;padding:12px;color:#5a4300;margin-bottom:12px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.cta{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 35%);z-index:15}
+.cta .btn{max-width:688px;margin:0 auto;display:flex}
+.plans{display:grid;gap:10px;margin:12px 0}
+.plan{border:2px solid var(--line);border-radius:14px;padding:14px;background:#fff;text-align:left;cursor:pointer;font:inherit;color:inherit;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.plan.on{border-color:var(--g);box-shadow:0 0 0 3px rgba(15,61,62,.12)}
+.plan b{font-size:18px}
+.plan .sv{color:var(--ok);font-size:13px;font-weight:600}
+.step{display:flex;gap:12px;margin:14px 0}
+.step i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font:700 14px/28px system-ui;text-align:center;font-style:normal}
+.numrow{display:flex;gap:8px;align-items:center;margin-top:6px}
+.num{font:700 20px ui-monospace,Menlo,monospace;background:#eef3f0;border-radius:10px;padding:6px 12px}
+.ok{color:var(--ok);font-weight:700;margin-top:12px}
+.modal{position:fixed;inset:0;background:rgba(10,25,22,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.modal>div{background:#fff;border-radius:20px 20px 0 0;max-width:720px;width:100%;max-height:85vh;overflow:auto;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+.modal ul{padding-left:20px}
+.warn{background:#fde4e1;color:#7a1610;padding:8px 14px;font-size:13px;font-weight:600}
+@media(min-width:720px){.modal{align-items:center}.modal>div{border-radius:20px}}
+</style>
+</head>
+<body>
+<div id="warn"></div>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#f2a900" stroke-width="2"/><circle cx="16" cy="16" r="9" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="16" cy="16" r="3.5" fill="#f2a900"/><path d="M16 16 L26.5 8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span id="bn">BourseRadar</span></div>
+  <div class="lang" id="lang"></div>
+</header>
+<main class="wrap" id="app"></main>
+<div id="modal"></div>
+
+<script>
+/*CONFIG_START*/
+const CONFIG={
+  APP_NAME:"BourseRadar",
+  WHATSAPP:"237600000000",      // ← TON numéro WhatsApp, format international sans le +
+  OM_NUMBER:"6XX XX XX XX",     // ← TON numéro Orange Money
+  OM_NAME:"Ton nom sur Orange Money",
+  MOMO_NUMBER:"",               // ← optionnel : numéro MTN MoMo (laisse vide si non utilisé)
+  PRICE_M:5000,
+  PRICE_T:13000,
+  TRIAL_HOURS:24,
+  SECRET:"bR7kQ29xLmZpA4vN",    // ← doit être IDENTIQUE dans admin.html
+  EPOCH:"2026-01-01"
+};
+/*CONFIG_END*/
+
+/*SHARED_START*/
+const EPOCH_MS=Date.parse(CONFIG.EPOCH+"T00:00:00Z");
+const DAY=86400000;
+const PLANS={M:{days:30},T:{days:90}};
+function cyrb53(str,seed){seed=seed||0;let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0,ch;i<str.length;i++){ch=str.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}h1=Math.imul(h1^(h1>>>16),2246822507);h1^=Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507);h2^=Math.imul(h1^(h1>>>13),3266489909);return 4294967296*(2097151&h2)+(h1>>>0);}
+function normPhone(p){let d=String(p||"").replace(/\D/g,"");if(d.startsWith("00"))d=d.slice(2);if(d.length===9&&/^[26]/.test(d))d="237"+d;return d;}
+function checksum(raw,phone){return cyrb53(CONFIG.SECRET+"|"+raw+"|"+normPhone(phone)).toString(36).toUpperCase().padStart(6,"0").slice(0,5);}
+function makeCode(plan,phone,nowMs){const d=Math.floor((nowMs-EPOCH_MS)/DAY);const day=d.toString(36).toUpperCase().padStart(3,"0");const rnd=Math.floor(Math.random()*46656).toString(36).toUpperCase().padStart(3,"0");const raw=plan+day+rnd;const full=raw+checksum(raw,phone);return "BR-"+full.slice(0,4)+"-"+full.slice(4,8)+"-"+full.slice(8,12);}
+function parseCode(code,phone,nowMs){const s=String(code||"").toUpperCase().replace(/[^A-Z0-9]/g,"");if(!s.startsWith("BR")||s.length!==14)return{ok:false,reason:"format"};const body=s.slice(2),raw=body.slice(0,7),c=body.slice(7);const plan=raw[0];if(!PLANS[plan])return{ok:false,reason:"format"};if(checksum(raw,phone)!==c)return{ok:false,reason:"invalid"};const issued=EPOCH_MS+parseInt(raw.slice(1,4),36)*DAY;if(nowMs>issued+8*DAY)return{ok:false,reason:"late",issued:issued,plan:plan};return{ok:true,plan:plan,issued:issued,until:issued+(PLANS[plan].days+1)*DAY};}
+/*SHARED_END*/
+
+/* ---------- Données des bourses ---------- */
+/* Les bourses vivent dans bourses.json, tenu à jour chaque jour par le robot de veille (dossier engine/). */
+let DATA=[],DATA_META={},dataState="loading";
+function loadData(){
+  dataState="loading";
+  return fetch("bourses.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
+    if(!j||!Array.isArray(j.bourses)||!j.bourses.length)throw new Error("vide");
+    DATA=j.bourses;DATA_META=j.meta||{};dataState="ok";
+  }).catch(()=>{dataState="error"});
+}
+
+/* ---------- Textes ---------- */
+const I18N={
+fr:{
+tagline:"Les bourses d'études faites pour ton profil",
+hero_h:"Trouve la bourse faite pour toi.",
+hero_p:"Réponds à quelques questions : tu vois tout de suite les bourses qui te correspondent, avec les pièces à préparer. {h} h d'accès gratuit, sans paiement.",
+f_name:"Prénom",f_phone:"Numéro WhatsApp",f_phone_h:"Pour activer ton accès après paiement. Format : 6XX XX XX XX ou +237…",
+f_level:"Niveau visé",f_level_ph:"Choisis ton niveau",f_field:"Domaine d'études",f_field_ph:"Choisis ton domaine",
+f_countries:"Pays qui t'intéressent",f_any:"🌐 Peu importe",
+f_consent:"J'accepte que mon profil soit enregistré sur mon appareil et d'être contacté(e) sur WhatsApp au sujet de mon accès. Voir la <a href=\"#\" data-a=\"legal\">confidentialité et les conditions</a>.",
+btn_go:"Voir mes bourses",btn_save:"Enregistrer",btn_cancel:"Annuler",
+err_name:"Entre ton prénom.",err_phone:"Numéro invalide (9 chiffres au Cameroun, ou format international).",err_level:"Choisis ton niveau.",err_field:"Choisis ton domaine.",err_countries:"Choisis au moins un pays, ou « Peu importe ».",err_consent:"Coche la case pour continuer.",
+hello:"Salut {name} 👋",found:"{n} bourses correspondent à ton niveau.",
+grp_main:"Pour tes pays",grp_other:"Autres pistes (autres pays)",
+none:"Aucune bourse trouvée pour ce profil pour l'instant. Essaie un autre domaine ou « Peu importe ».",
+st_trial:"Accès gratuit — il te reste",st_sub:"Abonné jusqu'au",
+st_exp:"Ton accès gratuit est terminé. Débloque pour revoir les détails, les liens officiels et les pièces à fournir.",
+sub_now:"Débloquer",compat:"Compatibilité",window:"Date limite habituelle",covers:"Ce que ça couvre",elig:"À vérifier pour toi",docs:"Pièces habituelles",docs_n:"{a}/{b} prêtes",site:"Site officiel",
+ver_yes:"Vérifié le {d}",ver_no:"À confirmer sur le site officiel avant de postuler",locked:"🔒 Détails réservés aux abonnés",deadline:"Date limite",days_left:"il reste {n} j",closed:"Clôturée pour l'instant",cmr_yes:"Éligible aux candidats camerounais (vérifié sur le site officiel)",cmr_short:"Cameroun éligible",link_bad:"Le lien officiel ne répond plus : nous le revérifions.",loading:"Chargement des bourses…",load_err:"Impossible de charger les bourses. Vérifie ta connexion internet.",retry:"Réessayer",
+edit:"Modifier mon profil",share:"Partager l'app",share_t:"Découvre BourseRadar : les bourses d'études faites pour ton profil. 24 h gratuites 👉 ",
+clear:"Effacer mon profil",clear_c:"Effacer ton profil de cet appareil ? Ton essai gratuit et ton abonnement restent enregistrés.",
+tip:"⚠️ Une vraie bourse ne demande jamais d'argent pour postuler. Postule toujours depuis le site officiel de la bourse.",
+disc:"BourseRadar est un service d'information indépendant, non affilié aux organismes de bourses. Aucune bourse n'est garantie.",
+legal_link:"Confidentialité et conditions",close:"Fermer",
+pay_h:"Débloque toutes les bourses",pay_p:"Accès complet : détails, pièces à fournir, liens officiels et suivi de tes dossiers.",
+plan_m:"1 mois",plan_t:"3 mois",plan_save:"Tu économises {s}",
+s1:"Envoie {amt} par Orange Money au",s1b:"Ou par MTN MoMo au",s2:"Envoie ta preuve de paiement sur WhatsApp.",s3:"Entre le code que tu reçois :",
+copy:"Copier",copied:"Copié ✓",paid_btn:"💬 J'ai payé — envoyer la preuve",
+wa_paid:"Bonjour BourseRadar, j'ai payé {amt} ({plan}) pour le numéro {phone}. ID de transaction : ",
+code_ph:"BR-XXXX-XXXX-XXXX",activate:"Activer mon accès",ok_act:"Accès activé jusqu'au {d} ✅",
+e_format:"Format de code incorrect.",e_invalid:"Code invalide pour ton numéro. Vérifie que tu l'as bien copié.",e_late:"Ce code est trop ancien. Écris-nous sur WhatsApp.",
+back:"← Retour",cfg_warn:"⚠️ Configuration : remplace ton numéro WhatsApp et ton numéro Orange Money dans index.html avant de publier.",
+lvl_lic1:"Licence 1 / Bachelor 1",lvl_lic2:"Licence 2 / Bachelor 2",lvl_lic3:"Licence 3 / Bachelor 3",lvl_mas1:"Master 1",lvl_mas2:"Master 2",lvl_doc:"Doctorat / PhD",
+lv_bachelor:"Licence",lv_master:"Master",lv_phd:"Doctorat",
+fld_eng:"Ingénierie et technologies",fld_sci:"Sciences exactes",fld_health:"Santé et médecine",fld_bus:"Économie, gestion, finance",fld_law:"Droit et sciences politiques",fld_hum:"Lettres, langues, sciences humaines",fld_edu:"Éducation",fld_agri:"Agriculture et environnement",fld_ict:"Informatique et numérique",fld_media:"Communication et médias",fld_arts:"Arts et design",fld_other:"Autre",
+c_CN:"Chine",c_FR:"France",c_DE:"Allemagne",c_GB:"Royaume-Uni",c_US:"États-Unis",c_CA:"Canada",c_TR:"Turquie",c_KR:"Corée du Sud",c_JP:"Japon",c_HU:"Hongrie",c_SE:"Suède",c_IT:"Italie",c_RU:"Russie",c_MA:"Maroc",c_ZA:"Afrique du Sud",c_NL:"Pays-Bas",c_CM:"Cameroun",c_AF:"Afrique (plusieurs pays)",c_EU:"Europe (plusieurs pays)",
+d_passport:"Passeport",d_diploma:"Diplômes",d_transcripts:"Relevés de notes",d_recs:"Lettres de recommandation",d_motivation:"Lettre de motivation",d_cv:"CV",d_project:"Projet d'études ou de recherche",d_language:"Certificat de langue (IELTS, TOEFL, TCF, HSK…)",d_medical:"Certificat médical",d_police:"Casier judiciaire",d_photo:"Photo d'identité",d_birth:"Acte de naissance",d_work:"Preuves d'expérience professionnelle",d_inst:"Dossier déposé via l'établissement (admission ou nomination)",
+legal:"<h2>Confidentialité et conditions</h2><h3>Confidentialité</h3><p>Ton profil (prénom, numéro, niveau, domaine, pays) est enregistré <b>uniquement sur ton appareil</b>. Nous ne recevons ces informations que si tu nous écris toi-même sur WhatsApp, par exemple pour activer ton accès. Nous les utilisons seulement pour te répondre et activer ton accès, et nous ne les vendons pas. Tu peux effacer ton profil à tout moment depuis l'application, et nous demander de supprimer nos échanges WhatsApp.</p><h3>Conditions</h3><ul><li>Les informations sur les bourses sont indicatives : dates, montants et conditions changent. Vérifie toujours sur le site officiel.</li><li>Nous ne garantissons l'obtention d'aucune bourse.</li><li>L'abonnement donne accès à l'application pendant la durée choisie. Les paiements ne sont pas remboursables une fois le code activé, sauf erreur de notre part.</li><li>Ne paie jamais pour candidater à une bourse officielle.</li></ul>"
+},
+en:{
+tagline:"Scholarships made for your profile",
+hero_h:"Find the scholarship made for you.",
+hero_p:"Answer a few questions and instantly see the scholarships that fit you, with the documents to prepare. {h} hours of free access, no payment.",
+f_name:"First name",f_phone:"WhatsApp number",f_phone_h:"Used to activate your access after payment. Format: 6XX XX XX XX or +237…",
+f_level:"Target level",f_level_ph:"Choose your level",f_field:"Field of study",f_field_ph:"Choose your field",
+f_countries:"Countries you are interested in",f_any:"🌐 Anywhere",
+f_consent:"I agree that my profile is saved on my device and that I may be contacted on WhatsApp about my access. See the <a href=\"#\" data-a=\"legal\">privacy and terms</a>.",
+btn_go:"See my scholarships",btn_save:"Save",btn_cancel:"Cancel",
+err_name:"Enter your first name.",err_phone:"Invalid number (9 digits in Cameroon, or international format).",err_level:"Choose your level.",err_field:"Choose your field.",err_countries:"Choose at least one country, or “Anywhere”.",err_consent:"Tick the box to continue.",
+hello:"Hi {name} 👋",found:"{n} scholarships match your level.",
+grp_main:"For your countries",grp_other:"Other leads (other countries)",
+none:"No scholarship found for this profile yet. Try another field or “Anywhere”.",
+st_trial:"Free access — time left:",st_sub:"Subscribed until",
+st_exp:"Your free access has ended. Unlock to see the details, official links and required documents again.",
+sub_now:"Unlock",compat:"Match",window:"Usual deadline",covers:"What it covers",elig:"To check for you",docs:"Usual documents",docs_n:"{a}/{b} ready",site:"Official website",
+ver_yes:"Checked on {d}",ver_no:"To be confirmed on the official site before applying",locked:"🔒 Details are for subscribers",deadline:"Deadline",days_left:"{n} days left",closed:"Closed for now",cmr_yes:"Open to Cameroonian applicants (checked on the official site)",cmr_short:"Cameroon eligible",link_bad:"The official link is not responding: we are re-checking it.",loading:"Loading scholarships…",load_err:"Could not load the scholarships. Check your internet connection.",retry:"Retry",
+edit:"Edit my profile",share:"Share the app",share_t:"Discover BourseRadar: scholarships made for your profile. 24 h free 👉 ",
+clear:"Delete my profile",clear_c:"Delete your profile from this device? Your free trial and subscription stay saved.",
+tip:"⚠️ A genuine scholarship never asks for money to apply. Always apply from the scholarship's official website.",
+disc:"BourseRadar is an independent information service, not affiliated with scholarship providers. No scholarship is guaranteed.",
+legal_link:"Privacy and terms",close:"Close",
+pay_h:"Unlock all scholarships",pay_p:"Full access: details, required documents, official links and application tracking.",
+plan_m:"1 month",plan_t:"3 months",plan_save:"You save {s}",
+s1:"Send {amt} by Orange Money to",s1b:"Or by MTN MoMo to",s2:"Send your proof of payment on WhatsApp.",s3:"Enter the code you receive:",
+copy:"Copy",copied:"Copied ✓",paid_btn:"💬 I paid — send proof",
+wa_paid:"Hello BourseRadar, I paid {amt} ({plan}) for the number {phone}. Transaction ID: ",
+code_ph:"BR-XXXX-XXXX-XXXX",activate:"Activate my access",ok_act:"Access activated until {d} ✅",
+e_format:"Wrong code format.",e_invalid:"Invalid code for your number. Check that you copied it correctly.",e_late:"This code is too old. Message us on WhatsApp.",
+back:"← Back",cfg_warn:"⚠️ Setup: replace your WhatsApp and Orange Money numbers in index.html before publishing.",
+lvl_lic1:"Bachelor Year 1 (Licence 1)",lvl_lic2:"Bachelor Year 2 (Licence 2)",lvl_lic3:"Bachelor Year 3 (Licence 3)",lvl_mas1:"Master's Year 1",lvl_mas2:"Master's Year 2",lvl_doc:"PhD / Doctorate",
+lv_bachelor:"Bachelor",lv_master:"Master",lv_phd:"PhD",
+fld_eng:"Engineering and technology",fld_sci:"Natural sciences",fld_health:"Health and medicine",fld_bus:"Economics, management, finance",fld_law:"Law and political science",fld_hum:"Humanities and languages",fld_edu:"Education",fld_agri:"Agriculture and environment",fld_ict:"Computing and digital",fld_media:"Communication and media",fld_arts:"Arts and design",fld_other:"Other",
+c_CN:"China",c_FR:"France",c_DE:"Germany",c_GB:"United Kingdom",c_US:"United States",c_CA:"Canada",c_TR:"Türkiye",c_KR:"South Korea",c_JP:"Japan",c_HU:"Hungary",c_SE:"Sweden",c_IT:"Italy",c_RU:"Russia",c_MA:"Morocco",c_ZA:"South Africa",c_NL:"Netherlands",c_CM:"Cameroon",c_AF:"Africa (several countries)",c_EU:"Europe (several countries)",
+d_passport:"Passport",d_diploma:"Diplomas",d_transcripts:"Transcripts",d_recs:"Recommendation letters",d_motivation:"Motivation letter",d_cv:"CV",d_project:"Study or research plan",d_language:"Language certificate (IELTS, TOEFL, TCF, HSK…)",d_medical:"Medical certificate",d_police:"Police record",d_photo:"ID photo",d_birth:"Birth certificate",d_work:"Proof of work experience",d_inst:"Application submitted through the institution (admission or nomination)",
+legal:"<h2>Privacy and terms</h2><h3>Privacy</h3><p>Your profile (first name, number, level, field, countries) is saved <b>only on your device</b>. We only receive this information if you message us on WhatsApp yourself, for example to activate your access. We use it only to reply to you and activate your access, and we never sell it. You can delete your profile at any time from the app, and ask us to delete our WhatsApp conversations.</p><h3>Terms</h3><ul><li>Scholarship information is indicative: dates, amounts and conditions change. Always check the official website.</li><li>We do not guarantee that you will get any scholarship.</li><li>A subscription gives access to the app for the chosen period. Payments are non-refundable once the code is activated, except in case of our error.</li><li>Never pay to apply for an official scholarship.</li></ul>"
+}};
+
+/* ---------- Utilitaires ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):(d===undefined?null:d)}catch(e){return d===undefined?null:d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function cookieGet(n){try{const m=document.cookie.match(new RegExp("(?:^|; )"+n+"=([^;]*)"));return m?decodeURIComponent(m[1]):null}catch(e){return null}}
+function cookieSet(n,v){try{document.cookie=n+"="+encodeURIComponent(v)+"; max-age=31536000; path=/; SameSite=Lax"}catch(e){}}
+const fmtF=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" F CFA";
+const fmtLeft=ms=>{const h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000);return h+" h "+String(m).padStart(2,"0")+" min"};
+const fmtDate=ms=>new Date(ms).toLocaleDateString(lang==="en"?"en-GB":"fr-FR",{day:"numeric",month:"long",year:"numeric"});
+const FLAG={CN:"🇨🇳",FR:"🇫🇷",DE:"🇩🇪",GB:"🇬🇧",US:"🇺🇸",CA:"🇨🇦",TR:"🇹🇷",KR:"🇰🇷",JP:"🇯🇵",HU:"🇭🇺",SE:"🇸🇪",IT:"🇮🇹",RU:"🇷🇺",MA:"🇲🇦",ZA:"🇿🇦",NL:"🇳🇱",CM:"🇨🇲",AF:"🌍",EU:"🇪🇺"};
+const LEVELS=[["lic1","bachelor"],["lic2","bachelor"],["lic3","bachelor"],["mas1","master"],["mas2","master"],["doc","phd"]];
+const LEVEL_MAP=Object.fromEntries(LEVELS);
+const FIELDS=["eng","sci","health","bus","law","hum","edu","agri","ict","media","arts","other"];
+const CHIPS=["CN","FR","DE","GB","US","CA","TR","KR","JP","HU","SE","IT","RU","MA","ZA","NL","CM","AF"];
+
+let lang=LS.get("br_lang")||((navigator.language||"fr").toLowerCase().indexOf("en")===0?"en":"fr");
+let profile=LS.get("br_profile");
+let sub=LS.get("br_sub");
+let view=profile?"results":"form";
+let draft={countries:[]};
+let openId=null,payPlan="M",lastType=null;
+const t=(k,p)=>{let s=(I18N[lang][k]!==undefined?I18N[lang][k]:(I18N.fr[k]!==undefined?I18N.fr[k]:k));if(p)for(const x in p)s=s.split("{"+x+"}").join(p[x]);return s};
+const waLink=(txt,num)=>"https://wa.me/"+(num||CONFIG.WHATSAPP)+"?text="+encodeURIComponent(txt);
+
+/* ---------- Essai et abonnement ---------- */
+function trialStart(){const a=LS.get("br_ts"),b=cookieGet("br_ts");const v=[a,b?+b:null].filter(Boolean);return v.length?Math.min.apply(null,v):null}
+function ensureTrial(){let s=trialStart();if(!s)s=Date.now();LS.set("br_ts",s);cookieSet("br_ts",s);return s}
+function status(){
+  const now=Date.now();
+  if(sub&&sub.until>now)return{type:"sub",until:sub.until};
+  const s=trialStart();
+  if(s&&profile){const end=s+CONFIG.TRIAL_HOURS*3600000;if(now<end)return{type:"trial",msLeft:end-now}}
+  return{type:"expired"};
+}
+const unlocked=()=>status().type!=="expired";
+
+/* ---------- Correspondance ---------- */
+function compute(){
+  const lv=LEVEL_MAP[profile.level];const any=profile.countries.indexOf("ANY")>=0;const out=[];
+  DATA.forEach(s=>{
+    if(s.cmr==="no")return;
+    if(s.lv.indexOf(lv)<0)return;
+    const fm=s.fl.indexOf("all")>=0?0.5:(s.fl.indexOf(profile.field)>=0?1:-1);
+    if(fm<0)return;
+    const cm=any||s.dest.some(d=>profile.countries.indexOf(d)>=0);
+    out.push({s:s,cm:cm,score:40+(cm?40:0)+Math.round(fm*20)});
+  });
+  out.sort((a,b)=>(a.s.st==="closed")-(b.s.st==="closed")||b.score-a.score||a.s.n.localeCompare(b.s.n));
+  return out;
+}
+
+/* ---------- Vues ---------- */
+function viewForm(edit){
+  const p=draft;
+  const lv=LEVELS.map(x=>`<option value="${x[0]}" ${p.level===x[0]?"selected":""}>${t("lvl_"+x[0])}</option>`).join("");
+  const fl=FIELDS.map(k=>`<option value="${k}" ${p.field===k?"selected":""}>${t("fld_"+k)}</option>`).join("");
+  const cs=p.countries||[];
+  const chips=CHIPS.map(c=>`<button type="button" class="chip ${cs.indexOf(c)>=0?"on":""}" data-a="chip" data-v="${c}">${FLAG[c]} ${t("c_"+c)}</button>`).join("");
+  return `${edit?`<button class="btn sm ghost" data-a="back" style="margin-bottom:12px">${t("back")}</button>`:`<section class="hero"><h1>${t("hero_h")}</h1><p>${t("hero_p",{h:CONFIG.TRIAL_HOURS})}</p></section>`}
+  <div class="card form">
+    <label for="name">${t("f_name")}</label><input id="name" autocomplete="given-name" value="${esc(p.name||"")}">
+    <label for="phone">${t("f_phone")}</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="6XX XX XX XX" value="${esc(p.phone||"")}"><small>${t("f_phone_h")}</small>
+    <label for="level">${t("f_level")}</label><select id="level"><option value="">${t("f_level_ph")}</option>${lv}</select>
+    <label for="field">${t("f_field")}</label><select id="field"><option value="">${t("f_field_ph")}</option>${fl}</select>
+    <label>${t("f_countries")}</label>
+    <div class="chips"><button type="button" class="chip ${cs.indexOf("ANY")>=0?"on":""}" data-a="chip" data-v="ANY">${t("f_any")}</button>${chips}</div>
+    <label class="chk"><input type="checkbox" id="consent" ${p.consent?"checked":""}><span>${t("f_consent")}</span></label>
+    <div class="err" id="err"></div>
+    <button class="btn" style="margin-top:14px" data-a="submit">${edit?t("btn_save"):t("btn_go")}</button>
+  </div>
+  <div class="foot"><p>${t("disc")}</p></div>`;
+}
+
+function banner(){
+  const s=status();
+  if(s.type==="trial")return `<div class="ban trial"><span>⏳ ${t("st_trial")} <b id="left">${fmtLeft(s.msLeft)}</b></span><button class="btn sm dark" data-a="pay">${t("sub_now")}</button></div>`;
+  if(s.type==="sub")return `<div class="ban sub">✅ ${t("st_sub")} ${fmtDate(s.until)}</div>`;
+  return `<div class="ban exp"><span>${t("st_exp")}</span><button class="btn" data-a="pay">🔓 ${t("sub_now")}</button></div>`;
+}
+
+const fmtISO=iso=>fmtDate(Date.parse(iso+"T12:00:00Z"));
+function winText(s){
+  if(s.st==="closed")return t("closed")+" · "+esc(s.w[lang]);
+  /* Une date exacte n'est affichée que si la fiche a été vérifiée (ver renseigné) : jamais de date non confirmée en gras. */
+  if(s.dl&&s.ver&&(s.st==="open"||s.st==="upcoming")){
+    const ms=Date.parse(s.dl+"T12:00:00Z"),days=Math.ceil((ms-Date.now())/86400000);
+    return t("deadline")+" : <b>"+esc(fmtISO(s.dl))+"</b>"+(days>=0&&days<=60?" · "+t("days_left",{n:days}):"");
+  }
+  return t("window")+" : "+esc(s.w[lang]);
+}
+function cardHTML(x,open,ok,checks){
+  const s=x.s,L=s[lang];
+  const tags=(s.cmr==="yes"?`<span class="tag cm">✓ ${t("cmr_short")}</span>`:"")+s.lv.map(l=>`<span class="tag">${t("lv_"+l)}</span>`).join("");
+  let det="";
+  if(!ok){
+    det=open?`<div class="det"><div class="lock">${t("locked")}</div><button class="btn" style="margin-top:10px" data-a="pay">🔓 ${t("sub_now")}</button></div>`:"";
+  }else if(open){
+    const done=checks[s.id]||[];
+    const dl=s.docs.map(d=>`<label><input type="checkbox" data-a="chk" data-id="${s.id}" data-d="${d}" ${done.indexOf(d)>=0?"checked":""}>${t("d_"+d)}</label>`).join("");
+    const n=s.docs.filter(d=>done.indexOf(d)>=0).length;
+    det=`<div class="det">
+      <h4>${t("covers")}</h4><p>${esc(L.cov)}</p>
+      <h4>${t("elig")}</h4><p>${esc(L.el)}</p>
+      <h4>${t("docs")} · ${t("docs_n",{a:n,b:s.docs.length})}</h4><div class="docs">${dl}</div>
+      <p style="margin-top:12px"><a class="btn sm dark" href="${esc(s.url)}" target="_blank" rel="noopener">${t("site")} ↗</a></p>
+      ${s.cmr==="yes"?`<div class="ver okc">✓ ${t("cmr_yes")}</div>`:""}
+      <div class="ver">${s.ver?t("ver_yes",{d:esc(fmtISO(s.ver))}):t("ver_no")}</div>
+      ${s.chk&&s.chk.ok===false?`<div class="ver bad">⚠️ ${t("link_bad")}</div>`:""}
+    </div>`;
+  }
+  return `<article class="card sch"><button class="sch-h" data-a="toggle" data-id="${s.id}">
+    <div class="sch-t"><b>${FLAG[s.c]||""} ${esc(s.n)}</b><span class="score ${x.cm?"":"lo"}">${x.score}%</span></div>
+    <div class="meta">${t("c_"+s.c)} · ${winText(s)}</div>
+    <div class="tags">${tags}</div>${ok?"":`<div class="lock">${t("locked")}</div>`}
+  </button>${det}</article>`;
+}
+
+function viewResults(){
+  const list=compute(),ok=unlocked(),checks=LS.get("br_checks",{});
+  const main=list.filter(x=>x.cm),other=list.filter(x=>!x.cm);
+  const grp=(arr)=>arr.map(x=>cardHTML(x,openId===x.s.id,ok,checks)).join("");
+  return `<h2>${t("hello",{name:esc(profile.name)})}</h2>
+  <p style="color:var(--muted)">${t("found",{n:list.length})}</p>
+  ${banner()}
+  ${list.length?"":`<div class="card">${t("none")}</div>`}
+  ${main.length?`<div class="sec">${t("grp_main")} (${main.length})</div>${grp(main)}`:""}
+  ${other.length?`<div class="sec">${t("grp_other")} (${other.length})</div>${grp(other)}`:""}
+  <div class="links"><button class="btn sm ghost" data-a="edit">✏️ ${t("edit")}</button><button class="btn sm ghost" data-a="share">📤 ${t("share")}</button><button class="btn sm ghost" data-a="clear">🗑 ${t("clear")}</button></div>
+  <div class="foot"><div class="tip">${t("tip")}</div><p>${t("disc")}</p><p><a href="#" data-a="legal">${t("legal_link")}</a></p></div>
+  ${ok?"":`<div class="cta"><button class="btn" data-a="pay">🔓 ${t("sub_now")} — ${fmtF(CONFIG.PRICE_M)}</button></div>`}`;
+}
+
+function viewPay(){
+  const amt=payPlan==="M"?CONFIG.PRICE_M:CONFIG.PRICE_T;
+  const save=CONFIG.PRICE_M*3-CONFIG.PRICE_T;
+  const planName=payPlan==="M"?t("plan_m"):t("plan_t");
+  return `<button class="btn sm ghost" data-a="back" style="margin-bottom:12px">${t("back")}</button>
+  <h2>${t("pay_h")}</h2><p style="color:var(--muted)">${t("pay_p")}</p>
+  <div class="plans">
+    <button class="plan ${payPlan==="M"?"on":""}" data-a="plan" data-v="M"><span><b>${t("plan_m")}</b></span><b>${fmtF(CONFIG.PRICE_M)}</b></button>
+    <button class="plan ${payPlan==="T"?"on":""}" data-a="plan" data-v="T"><span><b>${t("plan_t")}</b><br><span class="sv">${t("plan_save",{s:fmtF(save)})}</span></span><b>${fmtF(CONFIG.PRICE_T)}</b></button>
+  </div>
+  <div class="card">
+    <div class="step"><i>1</i><div>${t("s1",{amt:"<b>"+fmtF(amt)+"</b>"})}<div class="numrow"><span class="num">${esc(CONFIG.OM_NUMBER)}</span><button class="btn sm ghost" data-a="copy" data-v="${esc(CONFIG.OM_NUMBER)}">${t("copy")}</button></div><small>${esc(CONFIG.OM_NAME)}</small>
+      ${CONFIG.MOMO_NUMBER?`<small style="margin-top:8px">${t("s1b")} <b>${esc(CONFIG.MOMO_NUMBER)}</b></small>`:""}</div></div>
+    <div class="step"><i>2</i><div>${t("s2")}<div style="margin-top:8px"><a class="btn sm dark" target="_blank" rel="noopener" href="${esc(waLink(t("wa_paid",{amt:fmtF(amt),plan:planName,phone:profile?profile.phone:""})))}">${t("paid_btn")}</a></div></div></div>
+    <div class="step"><i>3</i><div style="flex:1">${t("s3")}<input id="code" style="margin-top:8px;text-transform:uppercase" placeholder="${t("code_ph")}" autocapitalize="characters" autocomplete="off"><div id="payMsg"></div><button class="btn" style="margin-top:10px" data-a="activate">${t("activate")}</button></div></div>
+  </div>
+  <div class="foot"><div class="tip">${t("tip")}</div></div>`;
+}
+
+function viewData(){return dataState==="error"?`<div class="card"><p>${t("load_err")}</p><button class="btn" data-a="reload">${t("retry")}</button></div>`:`<div class="card"><p>${t("loading")}</p></div>`}
+function render(){
+  document.documentElement.lang=lang;
+  $("#lang").innerHTML=`<button class="${lang==="fr"?"on":""}" data-a="lang" data-v="fr">FR</button><button class="${lang==="en"?"on":""}" data-a="lang" data-v="en">EN</button>`;
+  const w=$("#warn");w.innerHTML=(CONFIG.WHATSAPP==="237600000000"||CONFIG.OM_NUMBER.indexOf("X")>=0)?`<div class="warn">${t("cfg_warn")}</div>`:"";
+  let h="";
+  if(view==="results"&&dataState!=="ok")h=viewData();else if(view==="form")h=viewForm(false);else if(view==="edit")h=viewForm(true);else if(view==="pay")h=viewPay();else h=viewResults();
+  $("#app").innerHTML=h;
+  lastType=status().type;
+}
+function capture(){
+  if(view!=="form"&&view!=="edit")return;
+  ["name","phone","level","field"].forEach(id=>{const el=$("#"+id);if(el)draft[id]=el.value});
+  const c=$("#consent");if(c)draft.consent=c.checked;
+}
+function showModal(){$("#modal").innerHTML=`<div class="modal" data-a="closeModal"><div onclick="event.stopPropagation()">${t("legal")}<button class="btn" style="margin-top:12px" data-a="closeModal">${t("close")}</button></div></div>`}
+function submit(){
+  capture();
+  const d=draft,name=(d.name||"").trim(),ph=normPhone(d.phone);
+  let e="";
+  if(name.length<2)e=t("err_name");
+  else if(ph.length<10||ph.length>15)e=t("err_phone");
+  else if(!d.level)e=t("err_level");
+  else if(!d.field)e=t("err_field");
+  else if(!d.countries||!d.countries.length)e=t("err_countries");
+  else if(!d.consent)e=t("err_consent");
+  if(e){$("#err").textContent=e;return}
+  profile={name:name,phone:ph,level:d.level,field:d.field,countries:d.countries.slice(),consent:true,created:(profile&&profile.created)||Date.now()};
+  LS.set("br_profile",profile);ensureTrial();
+  view="results";render();window.scrollTo(0,0);
+}
+function activate(){
+  const r=parseCode($("#code").value,profile?profile.phone:"",Date.now());
+  const msg=$("#payMsg");
+  if(!r.ok){msg.innerHTML=`<div class="err">${t(r.reason==="late"?"e_late":(r.reason==="format"?"e_format":"e_invalid"))}</div>`;return}
+  sub={plan:r.plan,until:r.until};LS.set("br_sub",sub);
+  msg.innerHTML=`<div class="ok">${t("ok_act",{d:fmtDate(r.until)})}</div>`;
+  setTimeout(()=>{view="results";render();window.scrollTo(0,0)},1200);
+}
+
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("[data-a]");if(!b)return;
+  const a=b.dataset.a;
+  if(a==="chk")return;
+  if(b.tagName==="A")ev.preventDefault();
+  capture();
+  if(a==="lang"){lang=b.dataset.v;LS.set("br_lang",lang);render();if($("#modal").innerHTML)showModal();}
+  else if(a==="chip"){const v=b.dataset.v;let c=draft.countries||[];if(v==="ANY")c=c.indexOf("ANY")>=0?[]:["ANY"];else{c=c.filter(x=>x!=="ANY");const i=c.indexOf(v);if(i>=0)c.splice(i,1);else c.push(v)}draft.countries=c;render()}
+  else if(a==="submit")submit();
+  else if(a==="toggle"){openId=openId===b.dataset.id?null:b.dataset.id;render()}
+  else if(a==="pay"){view="pay";render();window.scrollTo(0,0)}
+  else if(a==="back"){view=profile?"results":"form";render();window.scrollTo(0,0)}
+  else if(a==="edit"){draft=Object.assign({},profile,{countries:profile.countries.slice()});view="edit";render();window.scrollTo(0,0)}
+  else if(a==="clear"){if(confirm(t("clear_c"))){profile=null;LS.set("br_profile",null);try{localStorage.removeItem("br_profile")}catch(e){}draft={countries:[]};view="form";render();window.scrollTo(0,0)}}
+  else if(a==="plan"){payPlan=b.dataset.v;render()}
+  else if(a==="copy"){const v=b.dataset.v;(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).catch(()=>{}).then(()=>{b.textContent=t("copied")})}
+  else if(a==="activate")activate();
+  else if(a==="reload"){loadData().then(()=>render());render()}
+  else if(a==="legal"){showModal()}
+  else if(a==="closeModal"){$("#modal").innerHTML=""}
+  else if(a==="share"){const url=location.href.split("#")[0];if(navigator.share)navigator.share({title:CONFIG.APP_NAME,text:t("share_t"),url:url}).catch(()=>{});else window.open("https://wa.me/?text="+encodeURIComponent(t("share_t")+url),"_blank")}
+});
+document.addEventListener("change",ev=>{
+  const b=ev.target;
+  if(b.dataset&&b.dataset.a==="chk"){
+    const c=LS.get("br_checks",{});const arr=c[b.dataset.id]||[];const d=b.dataset.d;
+    const i=arr.indexOf(d);if(b.checked&&i<0)arr.push(d);if(!b.checked&&i>=0)arr.splice(i,1);
+    c[b.dataset.id]=arr;LS.set("br_checks",c);
+    const open=openId;render();openId=open;
+  }
+});
+setInterval(()=>{
+  if(view==="results"){const s=status();if(s.type!==lastType){render();return}const el=$("#left");if(el&&s.type==="trial")el.textContent=fmtLeft(s.msLeft)}
+},20000);
+if(profile)ensureTrial();
+render();
+loadData().then(()=>{if(view==="results")render()});
+if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+</script>
+</body>
+</html>

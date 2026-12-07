@@ -1,0 +1,8 @@
+{
+ "_note": "Flux RSS d'annonces de bourses. Ce sont des AGRÉGATEURS (pas des sources officielles) : ils ne servent qu'à repérer des pistes, qui doivent ensuite être vérifiées sur la page officielle avant publication (voir promouvoir.py). Un flux qui ne répond pas est simplement ignoré.",
+ "flux": [
+  {"nom": "Scholars4Dev", "url": "https://www.scholars4dev.com/feed/"},
+  {"nom": "Opportunity Desk", "url": "https://opportunitydesk.org/feed/"},
+  {"nom": "Opportunities For Africans", "url": "https://www.opportunitiesforafricans.com/feed/"}
+ ]
+}

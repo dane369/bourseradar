@@ -1,0 +1,14 @@
+{
+  "name": "BourseRadar",
+  "short_name": "BourseRadar",
+  "description": "Les bourses d'études faites pour ton profil / Scholarships made for your profile",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6ee",
+  "theme_color": "#0f3d3e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+ "csc": {
+  "urls": [
+   "https://www.campuschina.org"
+  ]
+ },
+ "chev": {
+  "urls": [
+   "https://www.chevening.org/scholarships/application-timeline/",
+   "https://www.chevening.org"
+  ]
+ },
+ "cwm": {
+  "urls": [
+   "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships",
+   "https://cscuk.fcdo.gov.uk"
+  ]
+ },
+ "cwp": {
+  "urls": [
+   "https://cscuk.fcdo.gov.uk"
+  ]
+ },
+ "daad": {
+  "urls": [
+   "https://www.daad.de/en/"
+  ]
+ },
+ "tr": {
+  "urls": [
+   "https://turkiyeburslari.gov.tr"
+  ]
+ },
+ "fulb": {
+  "urls": [
+   "https://foreign.fulbrightonline.org"
+  ]
+ },
+ "eiff": {
+  "urls": [
+   "https://www.campusfrance.org"
+  ]
+ },
+ "cf": {
+  "urls": [
+   "https://www.campusfrance.org"
+  ]
+ },
+ "emjm": {
+  "urls": [
+   "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+  ]
+ },
+ "gks": {
+  "urls": [
+   "https://www.studyinkorea.go.kr"
+  ]
+ },
+ "mext": {
+  "urls": [
+   "https://www.studyinjapan.go.jp/en/"
+  ]
+ },
+ "sh": {
+  "urls": [
+   "https://stipendiumhungaricum.hu"
+  ]
+ },
+ "si": {
+  "urls": [
+   "https://si.se/en/apply/scholarships/"
+  ]
+ },
+ "mcf": {
+  "urls": [
+   "https://mastercardfdn.org/all/scholars/"
+  ]
+ },
+ "gates": {
+  "urls": [
+   "https://www.gatescambridge.org"
+  ]
+ },
+ "it": {
+  "urls": [
+   "https://studyinitaly.esteri.it"
+  ]
+ },
+ "ru": {
+  "urls": [
+   "https://education-in-russia.com"
+  ]
+ },
+ "ma": {
+  "urls": [
+   "https://www.amci.ma"
+  ]
+ },
+ "van": {
+  "urls": [
+   "https://vanier.gc.ca"
+  ]
+ },
+ "pear": {
+  "urls": [
+   "https://future.utoronto.ca/pearson/"
+  ]
+ },
+ "mand": {
+  "urls": [
+   "https://www.mandelarhodes.org"
+  ]
+ },
+ "pau": {
+  "urls": [
+   "https://pau-au.africa"
+  ]
+ },
+ "hol": {
+  "urls": [
+   "https://www.studyinnl.org"
+  ]
+ }
+}

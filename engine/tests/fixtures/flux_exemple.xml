@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Flux d'exemple</title>
+    <item>
+      <title>Fully Funded Africa Scholarship 2027 for Master Students</title>
+      <link>https://exemple.org/africa-scholarship-2027</link>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Open to African students. Deadline: 15 March 2027. Covers tuition and living costs.</p>]]></description>
+    </item>
+    <item>
+      <title>Software Engineer Vacancy at ACME</title>
+      <link>https://exemple.org/vacancy</link>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+      <description>Join our team.</description>
+    </item>
+    <item>
+      <title>Chevening Scholarships 2027 for Africans</title>
+      <link>https://exemple.org/chevening</link>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+      <description>Fully funded master scholarship in the UK for African students.</description>
+    </item>
+    <item>
+      <title>Scholarship for Africa: pay to apply today</title>
+      <link>https://exemple.org/arnaque</link>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+      <description>Fully funded scholarship for Africans. Registration fee required.</description>
+    </item>
+    <item>
+      <title>Old Africa Scholarship for Master Students</title>
+      <link>https://exemple.org/ancienne</link>
+      <pubDate>Mon, 05 Jan 2026 05:00:00 +0000</pubDate>
+      <description>Fully funded scholarship for African master students. Deadline: 10 January 2026.</description>
+    </item>
+  </channel>
+</rss>

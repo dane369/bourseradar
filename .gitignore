@@ -1,0 +1,6 @@
+# admin.html contient ton SECRET et génère les codes d'abonnement : ne le mets JAMAIS sur GitHub.
+admin.html
+**/admin.html
+__pycache__/
+*.pyc
+.env
