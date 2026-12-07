@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": ""
+  "maj": "2026-12-07T23:27:58Z"
  },
  "bourses": [
   {
@@ -46,7 +46,11 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "fails": 1,
+    "erreur": "HTTP 412"
+   }
   },
   {
    "id": "chev",
@@ -85,7 +89,16 @@
    "ver": "",
    "st": "closed",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "3fd9d9e90195"
+   }
   },
   {
    "id": "cwm",
@@ -123,7 +136,16 @@
    "ver": "",
    "st": "closed",
    "dl": "2026-10-20",
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "2ea0609223fd"
+   }
   },
   {
    "id": "cwp",
@@ -162,7 +184,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "0adf125535a2"
+   }
   },
   {
    "id": "daad",
@@ -204,7 +235,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "f199c2d3214f"
+   }
   },
   {
    "id": "tr",
@@ -245,7 +285,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "853f5b119bf0"
+   }
   },
   {
    "id": "fulb",
@@ -286,7 +335,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "7468d8ee728a"
+   }
   },
   {
    "id": "eiff",
@@ -328,7 +386,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "bb7c5e864fed"
+   }
   },
   {
    "id": "cf",
@@ -369,7 +436,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "bb7c5e864fed"
+   }
   },
   {
    "id": "emjm",
@@ -414,7 +490,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "68cfe1029a72"
+   }
   },
   {
    "id": "gks",
@@ -458,7 +543,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "6fa10183bb6c"
+   }
   },
   {
    "id": "mext",
@@ -501,7 +595,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "745f647a68f4"
+   }
   },
   {
    "id": "sh",
@@ -544,7 +647,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "4b8d00c1c75a"
+   }
   },
   {
    "id": "si",
@@ -585,7 +697,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "95ba5ff41243"
+   }
   },
   {
    "id": "mcf",
@@ -626,7 +747,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "ce2119199722"
+   }
   },
   {
    "id": "gates",
@@ -667,7 +797,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": false,
+    "hash": ""
+   }
   },
   {
    "id": "it",
@@ -708,7 +847,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "630617313980"
+   }
   },
   {
    "id": "ru",
@@ -749,7 +897,11 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "fails": 1,
+    "erreur": "HTTP 502"
+   }
   },
   {
    "id": "ma",
@@ -790,7 +942,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "ead687b7aee3"
+   }
   },
   {
    "id": "van",
@@ -828,7 +989,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": false,
+    "hash": ""
+   }
   },
   {
    "id": "pear",
@@ -866,7 +1036,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "94b1cbe37e5b"
+   }
   },
   {
    "id": "mand",
@@ -904,7 +1083,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "329eb48f485e"
+   }
   },
   {
    "id": "pau",
@@ -951,7 +1139,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "1729551caba1"
+   }
   },
   {
    "id": "hol",
@@ -989,7 +1186,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check"
+   "cmr": "check",
+   "chk": {
+    "ok": true,
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-07",
+    "erreur": "",
+    "lisible": true,
+    "hash": "d0954a834397"
+   }
   }
  ]
 }
