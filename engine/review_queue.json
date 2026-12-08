@@ -34,10 +34,10 @@
  {
   "id": "daad",
   "nom": "DAAD Scholarships",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
+  "raison": "bloquee",
+  "detail": "Le site bloque le robot : à vérifier à la main de temps en temps.",
   "cle": "",
-  "depuis": "2026-12-07"
+  "depuis": "2026-12-08"
  },
  {
   "id": "tr",

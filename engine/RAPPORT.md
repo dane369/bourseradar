@@ -1,12 +1,12 @@
 # Rapport de veille BourseRadar
 
-Dernière exécution : 2026-12-07T23:27:58Z
+Dernière exécution : 2026-12-08T06:10:01Z
 
 - Bourses suivies : 24
-- Pages officielles lues : 22 sur 24 (0 bloquées, 2 en échec)
+- Pages officielles lues : 21 sur 24 (1 bloquées, 2 en échec)
 - Revérifiées automatiquement aujourd'hui : 0
 
-## À revoir (24)
+## À revoir (23)
 
 | Bourse | Raison | Détail | Depuis |
 |---|---|---|---|
@@ -14,7 +14,6 @@ Dernière exécution : 2026-12-07T23:27:58Z
 | Chevening Scholarships | Nouvelle date détectée | Date limite détectée : 2027-07-08 (la page parle de candidatures ouvertes) — « ubilation when interview results are announced from mid-June onwards. 8 July 2027 Offer deadline If you are inv ». | 2026-12-07 |
 | Commonwealth Master's Scholarships | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
 | Commonwealth PhD Scholarships | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
-| DAAD Scholarships | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
 | Türkiye Burslari | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
 | Fulbright Foreign Student Program | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
 | Bourse d'excellence Eiffel | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
@@ -39,7 +38,11 @@ Dernière exécution : 2026-12-07T23:27:58Z
 
 Aucun.
 
+## Sites qui bloquent le robot (à ouvrir à la main de temps en temps)
+
+- DAAD Scholarships
+
 ## Nouvelles pistes
 
 - Flux lus : 3 sur 3
-- Nouvelles pistes aujourd'hui : 10 ; en attente de validation : 10
+- Nouvelles pistes aujourd'hui : 0 ; en attente de validation : 10
