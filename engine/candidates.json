@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T06:10:07Z",
+ "maj": "2026-12-09T06:50:07Z",
  "candidats": [
   {
    "titre": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
@@ -145,6 +145,23 @@
    "vu": "2026-12-07"
   },
   {
+   "titre": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
+   "lien": "https://opportunitydesk.org/2026/12/09/king-center-on-global-development-predoctoral-research-fellows-program-2027-2028/",
+   "source": "Opportunity Desk",
+   "publie": "2026-12-09",
+   "resume": "Deadline: January 4, 2027 Applications are open for the King Center on Global Development’s Predoctoral Research Fellows Program 2027. The King Center on Global Development’s Predoctoral Research Fellows program is a two-year, full-time res",
+   "score": 4,
+   "mots": [
+    "fellowship",
+    "doctoral",
+    "2027",
+    "2028"
+   ],
+   "limite": "2027-01-04",
+   "statut": "nouveau",
+   "vu": "2026-12-09"
+  },
+  {
    "titre": "Top 15+ UK Scholarships for International Students",
    "lien": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
    "source": "Scholars4Dev",
@@ -175,6 +192,22 @@
    "limite": "",
    "statut": "nouveau",
    "vu": "2026-12-07"
+  },
+  {
+   "titre": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
+   "lien": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026/",
+   "source": "Opportunity Desk",
+   "publie": "2026-12-09",
+   "resume": "Deadline: January 7, 2027 The Call for Applications for the UN DESA Fellowships Programme for Technical Cooperation Capacity Building and Human Resources Development 2026 edition is now open. This round of the Programme offers a total of 42",
+   "score": 4,
+   "mots": [
+    "fellowship",
+    "developing countr",
+    "2027"
+   ],
+   "limite": "2027-01-07",
+   "statut": "nouveau",
+   "vu": "2026-12-09"
   }
  ]
 }

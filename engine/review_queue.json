@@ -1,5 +1,13 @@
 [
  {
+  "id": "csc",
+  "nom": "Chinese Government Scholarship (CSC)",
+  "raison": "lien_mort",
+  "detail": "La page officielle ne répond plus depuis 3 jours (HTTP 412).",
+  "cle": "",
+  "depuis": "2026-12-09"
+ },
+ {
   "id": "chev",
   "nom": "Chevening Scholarships",
   "raison": "jamais_verifiee",
@@ -34,10 +42,10 @@
  {
   "id": "daad",
   "nom": "DAAD Scholarships",
-  "raison": "bloquee",
-  "detail": "Le site bloque le robot : à vérifier à la main de temps en temps.",
+  "raison": "jamais_verifiee",
+  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
   "cle": "",
-  "depuis": "2026-12-08"
+  "depuis": "2026-12-09"
  },
  {
   "id": "tr",
@@ -142,6 +150,14 @@
   "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
   "cle": "",
   "depuis": "2026-12-07"
+ },
+ {
+  "id": "ru",
+  "nom": "Bourse du gouvernement russe (quotas)",
+  "raison": "lien_mort",
+  "detail": "La page officielle ne répond plus depuis 3 jours (The read operation timed out).",
+  "cle": "",
+  "depuis": "2026-12-09"
  },
  {
   "id": "ma",
