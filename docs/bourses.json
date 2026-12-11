@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-11T01:54:42Z"
+  "maj": "2026-12-11T03:27:00Z"
  },
  "bourses": [
   {
@@ -48,7 +48,7 @@
    "dl": null,
    "cmr": "check",
    "chk": {
-    "fails": 6,
+    "fails": 7,
     "erreur": "HTTP 412",
     "ok": false
    }
@@ -900,7 +900,7 @@
    "dl": null,
    "cmr": "check",
    "chk": {
-    "fails": 6,
+    "fails": 7,
     "erreur": "HTTP 502",
     "ok": false
    }
