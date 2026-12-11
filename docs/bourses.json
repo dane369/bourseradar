@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-11T03:27:00Z"
+  "maj": "2026-12-11T06:46:10Z"
  },
  "bourses": [
   {
@@ -48,7 +48,7 @@
    "dl": null,
    "cmr": "check",
    "chk": {
-    "fails": 7,
+    "fails": 8,
     "erreur": "HTTP 412",
     "ok": false
    }
@@ -240,9 +240,9 @@
    "chk": {
     "ok": true,
     "fails": 0,
-    "blocked": false,
+    "blocked": true,
     "last": "2026-12-11",
-    "erreur": "",
+    "erreur": "HTTP 403",
     "lisible": true,
     "hash": "f199c2d3214f"
    }
@@ -552,7 +552,7 @@
     "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
-    "hash": "22f68ec1c979"
+    "hash": "afe9f49e575f"
    }
   },
   {
@@ -900,8 +900,8 @@
    "dl": null,
    "cmr": "check",
    "chk": {
-    "fails": 7,
-    "erreur": "HTTP 502",
+    "fails": 8,
+    "erreur": "The read operation timed out",
     "ok": false
    }
   },
