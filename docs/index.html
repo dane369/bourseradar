@@ -63,7 +63,7 @@ small{color:var(--muted);display:block;margin-top:4px;font-size:13px}
 .lock{color:var(--bad);font-weight:600;font-size:14px;margin-top:8px}
 .ver{font-size:12.5px;color:var(--muted);margin-top:10px}
 .ver.okc{color:#0b6b3a;font-weight:600}.ver.bad{color:#a4161a}
-.tag.cm{background:#e3f4e8;color:#0b6b3a}.meta b{color:#222}
+.tag.cm{background:#e3f4e8;color:#0b6b3a}.tag.fin.full{background:#fff1c7;color:#6b4a00}.tag.fin.partial{background:#f0eee9;color:#555}.tag.fin.varies{background:#eef3f0;color:var(--g)}.meta b{color:#222}
 .foot{margin-top:24px;font-size:13.5px;color:var(--muted)}
 .foot .tip{background:#fff3cf;border-radius:12px;padding:12px;color:#5a4300;margin-bottom:12px}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
@@ -151,7 +151,7 @@ none:"Aucune bourse trouvée pour ce profil pour l'instant. Essaie un autre doma
 st_trial:"Accès gratuit — il te reste",st_sub:"Abonné jusqu'au",
 st_exp:"Ton accès gratuit est terminé. Débloque pour revoir les détails, les liens officiels et les pièces à fournir.",
 sub_now:"Débloquer",compat:"Compatibilité",window:"Date limite habituelle",covers:"Ce que ça couvre",elig:"À vérifier pour toi",docs:"Pièces habituelles",docs_n:"{a}/{b} prêtes",site:"Site officiel",
-ver_yes:"Vérifié le {d}",ver_no:"À confirmer sur le site officiel avant de postuler",locked:"🔒 Détails réservés aux abonnés",deadline:"Date limite",days_left:"il reste {n} j",closed:"Clôturée pour l'instant",cmr_yes:"Éligible aux candidats camerounais (vérifié sur le site officiel)",cmr_short:"Cameroun éligible",link_bad:"Le lien officiel ne répond plus : nous le revérifions.",loading:"Chargement des bourses…",load_err:"Impossible de charger les bourses. Vérifie ta connexion internet.",retry:"Réessayer",
+fin_h:"Financement",fin_full:"Bourse complète",fin_partial:"Aide partielle",fin_varies:"Selon le programme",by_state:"financée par un État",by_org:"financée par une organisation internationale",by_foundation:"financée par une fondation",by_university:"financée par une université",ver_yes:"Vérifié le {d}",ver_no:"À confirmer sur le site officiel avant de postuler",locked:"🔒 Détails réservés aux abonnés",deadline:"Date limite",days_left:"il reste {n} j",closed:"Clôturée pour l'instant",cmr_yes:"Éligible aux candidats camerounais (vérifié sur le site officiel)",cmr_short:"Cameroun éligible",link_bad:"Le lien officiel ne répond plus : nous le revérifions.",loading:"Chargement des bourses…",load_err:"Impossible de charger les bourses. Vérifie ta connexion internet.",retry:"Réessayer",
 edit:"Modifier mon profil",share:"Partager l'app",share_t:"Découvre BourseRadar : les bourses d'études faites pour ton profil. 24 h gratuites 👉 ",
 clear:"Effacer mon profil",clear_c:"Effacer ton profil de cet appareil ? Ton essai gratuit et ton abonnement restent enregistrés.",
 tip:"⚠️ Une vraie bourse ne demande jamais d'argent pour postuler. Postule toujours depuis le site officiel de la bourse.",
@@ -188,7 +188,7 @@ none:"No scholarship found for this profile yet. Try another field or “Anywher
 st_trial:"Free access — time left:",st_sub:"Subscribed until",
 st_exp:"Your free access has ended. Unlock to see the details, official links and required documents again.",
 sub_now:"Unlock",compat:"Match",window:"Usual deadline",covers:"What it covers",elig:"To check for you",docs:"Usual documents",docs_n:"{a}/{b} ready",site:"Official website",
-ver_yes:"Checked on {d}",ver_no:"To be confirmed on the official site before applying",locked:"🔒 Details are for subscribers",deadline:"Deadline",days_left:"{n} days left",closed:"Closed for now",cmr_yes:"Open to Cameroonian applicants (checked on the official site)",cmr_short:"Cameroon eligible",link_bad:"The official link is not responding: we are re-checking it.",loading:"Loading scholarships…",load_err:"Could not load the scholarships. Check your internet connection.",retry:"Retry",
+fin_h:"Funding",fin_full:"Fully funded",fin_partial:"Partial funding",fin_varies:"Depends on the programme",by_state:"funded by a government",by_org:"funded by an international organisation",by_foundation:"funded by a foundation",by_university:"funded by a university",ver_yes:"Checked on {d}",ver_no:"To be confirmed on the official site before applying",locked:"🔒 Details are for subscribers",deadline:"Deadline",days_left:"{n} days left",closed:"Closed for now",cmr_yes:"Open to Cameroonian applicants (checked on the official site)",cmr_short:"Cameroon eligible",link_bad:"The official link is not responding: we are re-checking it.",loading:"Loading scholarships…",load_err:"Could not load the scholarships. Check your internet connection.",retry:"Retry",
 edit:"Edit my profile",share:"Share the app",share_t:"Discover BourseRadar: scholarships made for your profile. 24 h free 👉 ",
 clear:"Delete my profile",clear_c:"Delete your profile from this device? Your free trial and subscription stay saved.",
 tip:"⚠️ A genuine scholarship never asks for money to apply. Always apply from the scholarship's official website.",
@@ -302,7 +302,7 @@ function winText(s){
 }
 function cardHTML(x,open,ok,checks){
   const s=x.s,L=s[lang];
-  const tags=(s.cmr==="yes"?`<span class="tag cm">✓ ${t("cmr_short")}</span>`:"")+s.lv.map(l=>`<span class="tag">${t("lv_"+l)}</span>`).join("");
+  const tags=(s.cmr==="yes"?`<span class="tag cm">✓ ${t("cmr_short")}</span>`:"")+(s.fin?`<span class="tag fin ${s.fin.t}">${t("fin_"+s.fin.t)}</span>`:"")+s.lv.map(l=>`<span class="tag">${t("lv_"+l)}</span>`).join("");
   let det="";
   if(!ok){
     det=open?`<div class="det"><div class="lock">${t("locked")}</div><button class="btn" style="margin-top:10px" data-a="pay">🔓 ${t("sub_now")}</button></div>`:"";
@@ -311,7 +311,7 @@ function cardHTML(x,open,ok,checks){
     const dl=s.docs.map(d=>`<label><input type="checkbox" data-a="chk" data-id="${s.id}" data-d="${d}" ${done.indexOf(d)>=0?"checked":""}>${t("d_"+d)}</label>`).join("");
     const n=s.docs.filter(d=>done.indexOf(d)>=0).length;
     det=`<div class="det">
-      <h4>${t("covers")}</h4><p>${esc(L.cov)}</p>
+      ${s.fin?`<h4>${t("fin_h")}</h4><p>${t("fin_"+s.fin.t)} · ${t("by_"+s.fin.by)}</p>`:""}<h4>${t("covers")}</h4><p>${esc(L.cov)}</p>
       <h4>${t("elig")}</h4><p>${esc(L.el)}</p>
       <h4>${t("docs")} · ${t("docs_n",{a:n,b:s.docs.length})}</h4><div class="docs">${dl}</div>
       <p style="margin-top:12px"><a class="btn sm dark" href="${esc(s.url)}" target="_blank" rel="noopener">${t("site")} ↗</a></p>
