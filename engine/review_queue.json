@@ -3,7 +3,7 @@
   "id": "csc",
   "nom": "Chinese Government Scholarship (CSC)",
   "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 4 jours (HTTP 412).",
+  "detail": "La page officielle ne répond plus depuis 5 jours (HTTP 412).",
   "cle": "",
   "depuis": "2026-12-09"
  },
@@ -155,7 +155,7 @@
   "id": "ru",
   "nom": "Bourse du gouvernement russe (quotas)",
   "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 4 jours (The read operation timed out).",
+  "detail": "La page officielle ne répond plus depuis 5 jours (HTTP 502).",
   "cle": "",
   "depuis": "2026-12-09"
  },
