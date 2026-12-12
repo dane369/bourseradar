@@ -54,6 +54,8 @@ small{color:var(--muted);display:block;margin-top:4px;font-size:13px}
 .meta{color:var(--muted);font-size:14px;margin-top:4px}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .tag{background:#eef3f0;color:var(--g);border-radius:8px;padding:2px 8px;font-size:12px;font-weight:600}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#1fa75a;box-shadow:0 0 0 3px #d6f3e2;margin-right:7px;vertical-align:middle;flex:none}
+.legend{display:flex;align-items:center;gap:2px;color:var(--muted);font-size:14px;margin:2px 0 10px}
 .det{border-top:1px dashed var(--line);padding:14px 16px;background:#fcfbf7}
 .det h4{margin:12px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .det h4:first-child{margin-top:0}
@@ -151,7 +153,7 @@ none:"Aucune bourse trouvée pour ce profil pour l'instant. Essaie un autre doma
 st_trial:"Accès gratuit — il te reste",st_sub:"Abonné jusqu'au",
 st_exp:"Ton accès gratuit est terminé. Débloque pour revoir les détails, les liens officiels et les pièces à fournir.",
 sub_now:"Débloquer",compat:"Compatibilité",window:"Date limite habituelle",covers:"Ce que ça couvre",elig:"À vérifier pour toi",docs:"Pièces habituelles",docs_n:"{a}/{b} prêtes",site:"Site officiel",
-fin_h:"Financement",fin_full:"Bourse complète",fin_partial:"Aide partielle",fin_varies:"Selon le programme",by_state:"financée par un État",by_org:"financée par une organisation internationale",by_foundation:"financée par une fondation",by_university:"financée par une université",ver_yes:"Vérifié le {d}",ver_no:"À confirmer sur le site officiel avant de postuler",locked:"🔒 Détails réservés aux abonnés",deadline:"Date limite",days_left:"il reste {n} j",closed:"Clôturée pour l'instant",cmr_yes:"Éligible aux candidats camerounais (vérifié sur le site officiel)",cmr_short:"Cameroun éligible",link_bad:"Le lien officiel ne répond plus : nous le revérifions.",loading:"Chargement des bourses…",load_err:"Impossible de charger les bourses. Vérifie ta connexion internet.",retry:"Réessayer",
+legend_full:"Bourse totalement gratuite (financement complet)",maj:"Liste des bourses mise à jour le {d}",fin_h:"Financement",fin_full:"Bourse complète",fin_partial:"Aide partielle",fin_varies:"Selon le programme",by_state:"financée par un État",by_org:"financée par une organisation internationale",by_foundation:"financée par une fondation",by_university:"financée par une université",ver_yes:"Vérifié le {d}",ver_no:"À confirmer sur le site officiel avant de postuler",locked:"🔒 Détails réservés aux abonnés",deadline:"Date limite",days_left:"il reste {n} j",closed:"Clôturée pour l'instant",cmr_yes:"Éligible aux candidats camerounais (vérifié sur le site officiel)",cmr_short:"Cameroun éligible",link_bad:"Le lien officiel ne répond plus : nous le revérifions.",loading:"Chargement des bourses…",load_err:"Impossible de charger les bourses. Vérifie ta connexion internet.",retry:"Réessayer",
 edit:"Modifier mon profil",share:"Partager l'app",share_t:"Découvre BourseRadar : les bourses d'études faites pour ton profil. 24 h gratuites 👉 ",
 clear:"Effacer mon profil",clear_c:"Effacer ton profil de cet appareil ? Ton essai gratuit et ton abonnement restent enregistrés.",
 tip:"⚠️ Une vraie bourse ne demande jamais d'argent pour postuler. Postule toujours depuis le site officiel de la bourse.",
@@ -188,7 +190,7 @@ none:"No scholarship found for this profile yet. Try another field or “Anywher
 st_trial:"Free access — time left:",st_sub:"Subscribed until",
 st_exp:"Your free access has ended. Unlock to see the details, official links and required documents again.",
 sub_now:"Unlock",compat:"Match",window:"Usual deadline",covers:"What it covers",elig:"To check for you",docs:"Usual documents",docs_n:"{a}/{b} ready",site:"Official website",
-fin_h:"Funding",fin_full:"Fully funded",fin_partial:"Partial funding",fin_varies:"Depends on the programme",by_state:"funded by a government",by_org:"funded by an international organisation",by_foundation:"funded by a foundation",by_university:"funded by a university",ver_yes:"Checked on {d}",ver_no:"To be confirmed on the official site before applying",locked:"🔒 Details are for subscribers",deadline:"Deadline",days_left:"{n} days left",closed:"Closed for now",cmr_yes:"Open to Cameroonian applicants (checked on the official site)",cmr_short:"Cameroon eligible",link_bad:"The official link is not responding: we are re-checking it.",loading:"Loading scholarships…",load_err:"Could not load the scholarships. Check your internet connection.",retry:"Retry",
+legend_full:"Fully funded scholarship",maj:"Scholarship list updated on {d}",fin_h:"Funding",fin_full:"Fully funded",fin_partial:"Partial funding",fin_varies:"Depends on the programme",by_state:"funded by a government",by_org:"funded by an international organisation",by_foundation:"funded by a foundation",by_university:"funded by a university",ver_yes:"Checked on {d}",ver_no:"To be confirmed on the official site before applying",locked:"🔒 Details are for subscribers",deadline:"Deadline",days_left:"{n} days left",closed:"Closed for now",cmr_yes:"Open to Cameroonian applicants (checked on the official site)",cmr_short:"Cameroon eligible",link_bad:"The official link is not responding: we are re-checking it.",loading:"Loading scholarships…",load_err:"Could not load the scholarships. Check your internet connection.",retry:"Retry",
 edit:"Edit my profile",share:"Share the app",share_t:"Discover BourseRadar: scholarships made for your profile. 24 h free 👉 ",
 clear:"Delete my profile",clear_c:"Delete your profile from this device? Your free trial and subscription stay saved.",
 tip:"⚠️ A genuine scholarship never asks for money to apply. Always apply from the scholarship's official website.",
@@ -321,7 +323,7 @@ function cardHTML(x,open,ok,checks){
     </div>`;
   }
   return `<article class="card sch"><button class="sch-h" data-a="toggle" data-id="${s.id}">
-    <div class="sch-t"><b>${FLAG[s.c]||""} ${esc(s.n)}</b><span class="score ${x.cm?"":"lo"}">${x.score}%</span></div>
+    <div class="sch-t"><b>${s.fin&&s.fin.t==="full"?`<span class="dot" role="img" aria-label="${esc(t("legend_full"))}" title="${esc(t("legend_full"))}"></span>`:""}${FLAG[s.c]||""} ${esc(s.n)}</b><span class="score ${x.cm?"":"lo"}">${x.score}%</span></div>
     <div class="meta">${t("c_"+s.c)} · ${winText(s)}</div>
     <div class="tags">${tags}</div>${ok?"":`<div class="lock">${t("locked")}</div>`}
   </button>${det}</article>`;
@@ -333,12 +335,13 @@ function viewResults(){
   const grp=(arr)=>arr.map(x=>cardHTML(x,openId===x.s.id,ok,checks)).join("");
   return `<h2>${t("hello",{name:esc(profile.name)})}</h2>
   <p style="color:var(--muted)">${t("found",{n:list.length})}</p>
+  <p class="legend"><span class="dot"></span>${t("legend_full")}</p>
   ${banner()}
   ${list.length?"":`<div class="card">${t("none")}</div>`}
   ${main.length?`<div class="sec">${t("grp_main")} (${main.length})</div>${grp(main)}`:""}
   ${other.length?`<div class="sec">${t("grp_other")} (${other.length})</div>${grp(other)}`:""}
   <div class="links"><button class="btn sm ghost" data-a="edit">✏️ ${t("edit")}</button><button class="btn sm ghost" data-a="share">📤 ${t("share")}</button><button class="btn sm ghost" data-a="clear">🗑 ${t("clear")}</button></div>
-  <div class="foot"><div class="tip">${t("tip")}</div><p>${t("disc")}</p><p><a href="#" data-a="legal">${t("legal_link")}</a></p></div>
+  <div class="foot"><div class="tip">${t("tip")}</div><p>${t("disc")}</p>${DATA_META&&DATA_META.maj?`<p>${t("maj",{d:esc(fmtISO(DATA_META.maj.slice(0,10)))})}</p>`:""}<p><a href="#" data-a="legal">${t("legal_link")}</a></p></div>
   ${ok?"":`<div class="cta"><button class="btn" data-a="pay">🔓 ${t("sub_now")} — ${fmtF(CONFIG.PRICE_M)}</button></div>`}`;
 }
 
