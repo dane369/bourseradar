@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-12T23:20:12Z"
+  "maj": "2026-12-12T23:38:38Z"
  },
  "bourses": [
   {
@@ -52,7 +52,7 @@
     "by": "state"
    },
    "chk": {
-    "fails": 9,
+    "fails": 10,
     "erreur": "HTTP 412",
     "ok": false
    }
@@ -972,7 +972,7 @@
     "by": "state"
    },
    "chk": {
-    "fails": 9,
+    "fails": 10,
     "erreur": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
     "ok": false
    }
