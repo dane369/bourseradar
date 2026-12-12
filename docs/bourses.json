@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-11T06:46:10Z"
+  "maj": "2026-12-12T06:37:51Z"
  },
  "bourses": [
   {
@@ -48,7 +48,7 @@
    "dl": null,
    "cmr": "check",
    "chk": {
-    "fails": 8,
+    "fails": 9,
     "erreur": "HTTP 412",
     "ok": false
    }
@@ -95,7 +95,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "3fd9d9e90195"
@@ -142,7 +142,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "1694178f15f2"
@@ -190,7 +190,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "dd0d7bf8c728"
@@ -240,9 +240,9 @@
    "chk": {
     "ok": true,
     "fails": 0,
-    "blocked": true,
-    "last": "2026-12-11",
-    "erreur": "HTTP 403",
+    "blocked": false,
+    "last": "2026-12-12",
+    "erreur": "",
     "lisible": true,
     "hash": "f199c2d3214f"
    }
@@ -291,7 +291,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "853f5b119bf0"
@@ -341,7 +341,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "7468d8ee728a"
@@ -392,7 +392,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "16eaffbf082e"
@@ -442,7 +442,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "16eaffbf082e"
@@ -496,7 +496,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "b93b63186342"
@@ -549,10 +549,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
-    "hash": "afe9f49e575f"
+    "hash": "e0e4605dcca7"
    }
   },
   {
@@ -601,7 +601,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "745f647a68f4"
@@ -653,10 +653,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
-    "hash": "4b8d00c1c75a"
+    "hash": "d15fcdc3d72b"
    }
   },
   {
@@ -703,7 +703,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "95ba5ff41243"
@@ -753,10 +753,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
-    "hash": "e7418c805793"
+    "hash": "56e75d4e5395"
    }
   },
   {
@@ -803,7 +803,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": false,
     "hash": ""
@@ -853,7 +853,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "630617313980"
@@ -900,8 +900,8 @@
    "dl": null,
    "cmr": "check",
    "chk": {
-    "fails": 8,
-    "erreur": "The read operation timed out",
+    "fails": 9,
+    "erreur": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
     "ok": false
    }
   },
@@ -949,7 +949,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "ead687b7aee3"
@@ -996,7 +996,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": false,
     "hash": ""
@@ -1043,7 +1043,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "94b1cbe37e5b"
@@ -1090,7 +1090,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "329eb48f485e"
@@ -1146,7 +1146,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "1729551caba1"
@@ -1193,7 +1193,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-11",
+    "last": "2026-12-12",
     "erreur": "",
     "lisible": true,
     "hash": "d0954a834397"
