@@ -10,42 +10,10 @@
  {
   "id": "chev",
   "nom": "Chevening Scholarships",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "chev",
-  "nom": "Chevening Scholarships",
   "raison": "nouvelle_date",
   "detail": "Date limite détectée : 2027-07-08 (la page parle de candidatures ouvertes) — « ubilation when interview results are announced from mid-June onwards. 8 July 2027 Offer deadline If you are inv ».",
   "cle": "2027-07-08",
   "depuis": "2026-12-07"
- },
- {
-  "id": "cwm",
-  "nom": "Commonwealth Master's Scholarships",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "cwp",
-  "nom": "Commonwealth PhD Scholarships",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "daad",
-  "nom": "DAAD Scholarships",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-12"
  },
  {
   "id": "tr",
@@ -56,44 +24,20 @@
   "depuis": "2026-12-07"
  },
  {
-  "id": "fulb",
-  "nom": "Fulbright Foreign Student Program",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
   "id": "eiff",
   "nom": "Bourse d'excellence Eiffel",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
+  "raison": "date_introuvable",
+  "detail": "La date limite enregistrée (06/01/2027) n'apparaît plus sur la page officielle.",
+  "cle": "2027-01-06",
+  "depuis": "2026-12-12"
  },
  {
   "id": "cf",
   "nom": "Bourses du gouvernement français (Campus France)",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "emjm",
-  "nom": "Erasmus Mundus Joint Masters",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "gks",
-  "nom": "Global Korea Scholarship (GKS)",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
+  "raison": "date_introuvable",
+  "detail": "La date limite enregistrée (01/02/2027) n'apparaît plus sur la page officielle.",
+  "cle": "2027-02-01",
+  "depuis": "2026-12-12"
  },
  {
   "id": "mext",
@@ -104,24 +48,8 @@
   "depuis": "2026-12-07"
  },
  {
-  "id": "sh",
-  "nom": "Stipendium Hungaricum",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
   "id": "si",
   "nom": "Swedish Institute Scholarships for Global Professionals",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "mcf",
-  "nom": "Mastercard Foundation Scholars Program",
   "raison": "jamais_verifiee",
   "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
   "cle": "",
@@ -144,14 +72,6 @@
   "depuis": "2026-12-07"
  },
  {
-  "id": "it",
-  "nom": "Bourses du gouvernement italien",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
   "id": "ru",
   "nom": "Bourse du gouvernement russe (quotas)",
   "raison": "lien_mort",
@@ -168,43 +88,11 @@
   "depuis": "2026-12-07"
  },
  {
-  "id": "van",
-  "nom": "Vanier Canada Graduate Scholarships",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "pear",
-  "nom": "Lester B. Pearson International Scholarship",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
   "id": "mand",
   "nom": "Mandela Rhodes Scholarship",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "pau",
-  "nom": "Pan African University (PAU)",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
- },
- {
-  "id": "hol",
-  "nom": "Holland Scholarship",
-  "raison": "jamais_verifiee",
-  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
-  "cle": "",
-  "depuis": "2026-12-07"
+  "raison": "date_introuvable",
+  "detail": "La date limite enregistrée (14/04/2027) n'apparaît plus sur la page officielle.",
+  "cle": "2027-04-14",
+  "depuis": "2026-12-12"
  }
 ]
