@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-12T06:37:51Z"
+  "maj": "2026-12-11T06:46:10Z"
  },
  "bourses": [
   {
@@ -21,15 +21,15 @@
    ],
    "fr": {
     "cov": "Frais d'études, logement, allocation mensuelle et assurance santé généralement pris en charge.",
-    "el": "Limites d'âge selon le niveau, bon dossier académique, bonne santé. Plusieurs voies de candidature (ambassade, universités)."
+    "el": "Limites d'âge selon le niveau, bon dossier académique, bonne santé. Plusieurs voies de candidature (ambassade, universités). Pour la licence, un relevé du test CSCA peut être demandé (à confirmer pour le Cameroun)."
    },
    "en": {
     "cov": "Tuition, housing, monthly stipend and health insurance are usually covered.",
-    "el": "Age limits depend on the level, solid academic record, good health. Several application routes (embassy, universities)."
+    "el": "Age limits depend on the level, solid academic record, good health. Several application routes (embassy, universities). For bachelor's, a CSCA test report may be required (to be confirmed for Cameroon)."
    },
    "w": {
-    "fr": "Souvent de janvier à avril",
-    "en": "Usually January to April"
+    "fr": "Cycle 2027/28 ouvert depuis fin octobre 2026 ; chaque ambassade de Chine fixe sa date (notice du Cameroun non trouvée)",
+    "en": "2027/28 round open since late October 2026; each Chinese embassy sets its own date (no notice found for Cameroon)"
    },
    "docs": [
     "passport",
@@ -43,12 +43,16 @@
     "photo"
    ],
    "url": "https://www.campuschina.org",
-   "ver": "",
+   "ver": "2026-12-12",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
-    "fails": 9,
+    "fails": 8,
     "erreur": "HTTP 412",
     "ok": false
    }
@@ -75,8 +79,8 @@
     "el": "At least 2 years of work experience and a commitment to return home after the master's. Check that Cameroon is on the eligible list."
    },
    "w": {
-    "fr": "prochaine ouverture habituelle : août (cycle 2027/28 clos en octobre 2026)",
-    "en": "usually reopens in August (2027/28 round closed in October 2026)"
+    "fr": "Programme fermé au Cameroun ; cycle mondial 2027/28 clos le 6 octobre 2026 ; visa étudiant britannique refusé aux Camerounais depuis le 26 mars 2026",
+    "en": "Programme closed in Cameroon; 2027/28 global round closed on 6 October 2026; UK student visa refused to Cameroonians since 26 March 2026"
    },
    "docs": [
     "motivation",
@@ -87,15 +91,19 @@
     "passport"
    ],
    "url": "https://www.chevening.org",
-   "ver": "",
+   "ver": "2026-12-12",
    "st": "closed",
    "dl": null,
-   "cmr": "check",
+   "cmr": "no",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "3fd9d9e90195"
@@ -123,8 +131,8 @@
     "el": "For citizens of low and middle income Commonwealth countries; application is often through a national nominating body. Check this year's conditions."
    },
    "w": {
-    "fr": "prochain appel attendu vers l'automne 2027 (cycle 2027/28 clos le 20 octobre 2026)",
-    "en": "next call expected around autumn 2027 (2027/28 round closed on 20 October 2026)"
+    "fr": "Cameroun absent de la liste des pays éligibles 2027/28 ; clôture du master le 20 octobre 2026 ; visa étudiant britannique refusé aux Camerounais depuis le 26 mars 2026",
+    "en": "Cameroon not on the 2027/28 eligible country list; master's round closed on 20 October 2026; UK student visa refused to Cameroonians since 26 March 2026"
    },
    "docs": [
     "diploma",
@@ -134,15 +142,19 @@
     "passport"
    ],
    "url": "https://cscuk.fcdo.gov.uk",
-   "ver": "",
+   "ver": "2026-12-12",
    "st": "closed",
    "dl": "2026-10-20",
-   "cmr": "check",
+   "cmr": "no",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "1694178f15f2"
@@ -170,8 +182,8 @@
     "el": "PhD in the UK for citizens of eligible Commonwealth countries; application is often through a national nominating body."
    },
    "w": {
-    "fr": "Variable, souvent en automne",
-    "en": "Varies, often in autumn"
+    "fr": "PhD : ouverture le 8 septembre 2026, clôture non trouvée ; visa étudiant britannique refusé aux Camerounais depuis le 26 mars 2026",
+    "en": "PhD: opened 8 September 2026, closing date not found; UK student visa refused to Cameroonians since 26 March 2026"
    },
    "docs": [
     "diploma",
@@ -182,15 +194,19 @@
     "passport"
    ],
    "url": "https://cscuk.fcdo.gov.uk",
-   "ver": "",
+   "ver": "2026-12-12",
    "st": "unknown",
    "dl": null,
-   "cmr": "check",
+   "cmr": "no",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "dd0d7bf8c728"
@@ -211,16 +227,16 @@
     "all"
    ],
    "fr": {
-    "cov": "Allocation mensuelle, assurance et frais de voyage selon le programme.",
+    "cov": "Allocation mensuelle, assurance et frais de voyage selon le programme. Exemple de bourse de master : environ 992 € par mois plus exemption des frais de scolarité (d'après des sites relais).",
     "el": "Programmes variés (master, doctorat, recherche). Conditions et délais propres à chaque programme."
    },
    "en": {
-    "cov": "Monthly allowance, insurance and travel costs depending on the programme.",
+    "cov": "Monthly allowance, insurance and travel costs depending on the programme. Example of a master's award: about €992 per month plus tuition waiver (from secondary sites).",
     "el": "Many programmes (master's, PhD, research). Conditions and deadlines depend on each programme."
    },
    "w": {
-    "fr": "Variable, souvent d'août à octobre selon le programme",
-    "en": "Varies, often August to October depending on the programme"
+    "fr": "Pas de date unique : chaque programme fixe la sienne (EPOS : date propre à chaque cours ; Helmut-Schmidt : appel 2026 clos le 31 juillet, prochain non publié)",
+    "en": "No single date: each programme sets its own (EPOS: each course has its own date; Helmut-Schmidt: 2026 call closed on 31 July, next one not published)"
    },
    "docs": [
     "cv",
@@ -233,16 +249,20 @@
     "passport"
    ],
    "url": "https://www.daad.de/en/",
-   "ver": "",
+   "ver": "2026-12-12",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "varies",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
-    "blocked": false,
-    "last": "2026-12-12",
-    "erreur": "",
+    "blocked": true,
+    "last": "2026-12-11",
+    "erreur": "HTTP 403",
     "lisible": true,
     "hash": "f199c2d3214f"
    }
@@ -287,11 +307,15 @@
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "853f5b119bf0"
@@ -320,8 +344,8 @@
     "el": "Apply through the Fulbright commission or US embassy in your country; strong English required."
    },
    "w": {
-    "fr": "Variable selon le pays (souvent printemps–été pour la rentrée suivante)",
-    "en": "Varies by country (often spring–summer for the following year)"
+    "fr": "Aucune date limite trouvée à ce jour",
+    "en": "No deadline found so far"
    },
    "docs": [
     "cv",
@@ -333,15 +357,19 @@
     "passport"
    ],
    "url": "https://foreign.fulbrightonline.org",
-   "ver": "",
+   "ver": "2026-12-08",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "7468d8ee728a"
@@ -365,15 +393,15 @@
    ],
    "fr": {
     "cov": "Allocation mensuelle, billet d'avion, assurance et aides complémentaires.",
-    "el": "Le dossier est déposé par un établissement français, pas par toi directement. Domaines prioritaires : ingénierie, économie-gestion, droit et sciences politiques."
+    "el": "Le dossier est déposé par un établissement français, pas par toi directement. 7 domaines prioritaires : vérifie que le tien en fait partie."
    },
    "en": {
     "cov": "Monthly allowance, flight, insurance and extra support.",
-    "el": "The application is submitted by a French institution, not by you directly. Priority fields: engineering, economics-management, law and political science."
+    "el": "The application is submitted by a French institution, not by you directly. 7 priority fields: check that yours is one of them."
    },
    "w": {
-    "fr": "Dépôt par l'établissement, souvent novembre–janvier",
-    "en": "Submitted by the institution, often November–January"
+    "fr": "Dépôt par l'établissement français, jusqu'au 6 janvier 2027",
+    "en": "Submitted by the French institution, until 6 January 2027"
    },
    "docs": [
     "inst",
@@ -384,15 +412,19 @@
     "language"
    ],
    "url": "https://www.campusfrance.org",
-   "ver": "",
-   "st": "unknown",
-   "dl": null,
+   "ver": "2026-12-08",
+   "st": "open",
+   "dl": "2027-01-06",
    "cmr": "check",
+   "fin": {
+    "t": "partial",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "16eaffbf082e"
@@ -415,15 +447,15 @@
    ],
    "fr": {
     "cov": "Selon le programme : allocation mensuelle, couverture santé, aide au voyage.",
-    "el": "Procédure via Campus France Cameroun (« Études en France »). Les programmes changent selon l'année."
+    "el": "Procédure via Campus France Cameroun (« Études en France »). Les programmes changent selon l'année. Frais de procédure : 85 000 FCFA, plus 16 000 FCFA au centre de visas."
    },
    "en": {
     "cov": "Depending on the programme: monthly allowance, health cover, travel aid.",
-    "el": "Procedure through Campus France Cameroon (“Études en France”). Programmes change from year to year."
+    "el": "Procedure through Campus France Cameroon (“Études en France”). Programmes change from year to year. Procedure fee: 85,000 FCFA, plus 16,000 FCFA at the visa centre."
    },
    "w": {
-    "fr": "Variable selon le programme",
-    "en": "Varies by programme"
+    "fr": "Dossier avant le 15 décembre 2026 (L1) ; avant le 1er février 2027 (L2 et plus)",
+    "en": "File before 15 December 2026 (first year) ; before 1 February 2027 (second year and above)"
    },
    "docs": [
     "passport",
@@ -434,15 +466,19 @@
     "motivation"
    ],
    "url": "https://www.campusfrance.org",
-   "ver": "",
-   "st": "unknown",
-   "dl": null,
+   "ver": "2026-12-08",
+   "st": "open",
+   "dl": "2027-02-01",
    "cmr": "check",
+   "fin": {
+    "t": "partial",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "16eaffbf082e"
@@ -475,8 +511,8 @@
     "el": "You apply directly to each master's in the catalogue; studies in at least 2 European countries."
    },
    "w": {
-    "fr": "Selon le master, souvent d'octobre à janvier",
-    "en": "Depends on the master's, often October to January"
+    "fr": "Pas de date nationale unique : chaque master fixe la sienne",
+    "en": "No single national date: each master's sets its own"
    },
    "docs": [
     "cv",
@@ -488,15 +524,19 @@
     "passport"
    ],
    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-   "ver": "",
+   "ver": "2026-12-08",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "org"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "b93b63186342"
@@ -526,8 +566,8 @@
     "el": "Embassy route or university route; age and grade limits depend on the level."
    },
    "w": {
-    "fr": "Variable : voie ambassade (souvent début d'année) et voie université",
-    "en": "Varies: embassy route (often early in the year) and university route"
+    "fr": "GKS-U 2027 : étape ambassade passée ; GKS-G (master, doctorat) 2027 pas encore publié (l'appel 2026 était sorti en février 2026) ; aucune page du Cameroun trouvée, voie université possible",
+    "en": "GKS-U 2027: embassy stage over; GKS-G (master's, PhD) 2027 not yet published (the 2026 call came out in February 2026); no Cameroon page found, university route possible"
    },
    "docs": [
     "passport",
@@ -541,18 +581,22 @@
     "birth"
    ],
    "url": "https://www.studyinkorea.go.kr",
-   "ver": "",
+   "ver": "2026-12-12",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
-    "hash": "e0e4605dcca7"
+    "hash": "afe9f49e575f"
    }
   },
   {
@@ -597,11 +641,15 @@
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "745f647a68f4"
@@ -624,15 +672,15 @@
    ],
    "fr": {
     "cov": "Frais d'études, logement ou aide au logement, allocation mensuelle et assurance.",
-    "el": "Vérifie que le Cameroun fait partie des pays partenaires pour l'année ; candidature via la plateforme officielle."
+    "el": "Le Cameroun ne figure pas dans la liste des pays partenaires 2026/27 et l'appel 2027/28 n'est pas publié. Candidature via la plateforme officielle."
    },
    "en": {
     "cov": "Tuition, housing or housing aid, monthly allowance and insurance.",
-    "el": "Check that Cameroon is a partner country for the year; apply through the official platform."
+    "el": "Cameroon is not on the 2026/27 partner country list and the 2027/28 call is not published. Apply through the official platform."
    },
    "w": {
-    "fr": "Souvent décembre–janvier",
-    "en": "Usually December–January"
+    "fr": "Appel 2027/28 non publié",
+    "en": "2027/28 call not published"
    },
    "docs": [
     "passport",
@@ -645,18 +693,22 @@
     "cv"
    ],
    "url": "https://stipendiumhungaricum.hu",
-   "ver": "",
+   "ver": "2026-12-08",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
-    "hash": "d15fcdc3d72b"
+    "hash": "4b8d00c1c75a"
    }
   },
   {
@@ -699,11 +751,15 @@
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "95ba5ff41243"
@@ -727,11 +783,11 @@
    ],
    "fr": {
     "cov": "Bourse complète via des universités partenaires, avec accompagnement et programme de leadership.",
-    "el": "Pour de jeunes Africains talentueux avec besoin financier ; chaque université partenaire a son propre calendrier."
+    "el": "Pour de jeunes Africains talentueux avec besoin financier ; chaque université partenaire a son propre calendrier. Certaines universités partenaires demandent des frais de dossier, remboursés si tu es retenu(e)."
    },
    "en": {
     "cov": "Full scholarship through partner universities, with mentoring and a leadership programme.",
-    "el": "For talented young Africans with financial need; each partner university has its own calendar."
+    "el": "For talented young Africans with financial need; each partner university has its own calendar. Some partner universities charge an application fee, refunded if you are selected."
    },
    "w": {
     "fr": "Variable selon l'université partenaire",
@@ -745,18 +801,22 @@
     "passport"
    ],
    "url": "https://mastercardfdn.org/all/scholars/",
-   "ver": "",
+   "ver": "2026-12-08",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "foundation"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
-    "hash": "56e75d4e5395"
+    "hash": "e7418c805793"
    }
   },
   {
@@ -782,8 +842,8 @@
     "el": "To study at the University of Cambridge; highly selective; admission is required."
    },
    "w": {
-    "fr": "Souvent d'octobre à décembre",
-    "en": "Usually October to December"
+    "fr": "Visa étudiant britannique refusé aux Camerounais depuis le 26 mars 2026 ; dates 2027 non vérifiées",
+    "en": "UK student visa refused to Cameroonians since 26 March 2026; 2027 dates not verified"
    },
    "docs": [
     "cv",
@@ -798,12 +858,16 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check",
+   "cmr": "no",
+   "fin": {
+    "t": "full",
+    "by": "foundation"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": false,
     "hash": ""
@@ -833,8 +897,8 @@
     "el": "For foreign students; open levels and conditions change every year."
    },
    "w": {
-    "fr": "Variable, souvent début d'année",
-    "en": "Varies, often early in the year"
+    "fr": "Dernier appel clos le 26 mars 2026 ; le suivant n'est pas publié",
+    "en": "Last call closed on 26 March 2026; the next one is not published"
    },
    "docs": [
     "diploma",
@@ -845,15 +909,19 @@
     "cv"
    ],
    "url": "https://studyinitaly.esteri.it",
-   "ver": "",
-   "st": "unknown",
-   "dl": null,
+   "ver": "2026-12-08",
+   "st": "closed",
+   "dl": "2026-03-26",
    "cmr": "check",
+   "fin": {
+    "t": "varies",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "630617313980"
@@ -899,9 +967,13 @@
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
-    "fails": 9,
-    "erreur": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+    "fails": 8,
+    "erreur": "The read operation timed out",
     "ok": false
    }
   },
@@ -945,11 +1017,15 @@
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "varies",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "ead687b7aee3"
@@ -977,8 +1053,8 @@
     "el": "PhD in Canada; you must be nominated by a Canadian university."
    },
    "w": {
-    "fr": "Nomination par l'université, souvent septembre–octobre",
-    "en": "Nomination by the university, often September–October"
+    "fr": "Programme fermé, remplacé par un autre programme canadien",
+    "en": "Programme closed, replaced by another Canadian programme"
    },
    "docs": [
     "inst",
@@ -988,15 +1064,19 @@
     "transcripts"
    ],
    "url": "https://vanier.gc.ca",
-   "ver": "",
-   "st": "unknown",
+   "ver": "2026-12-08",
+   "st": "closed",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "state"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": false,
     "hash": ""
@@ -1024,8 +1104,8 @@
     "el": "Nominated by your school; academic excellence and leadership; University of Toronto."
    },
    "w": {
-    "fr": "Nomination par l'école, souvent novembre–janvier",
-    "en": "Nomination by the school, often November–January"
+    "fr": "Dates 2027 déjà passées ; prochain cycle à suivre",
+    "en": "2027 dates have already passed; next round to follow"
    },
    "docs": [
     "inst",
@@ -1035,15 +1115,19 @@
     "language"
    ],
    "url": "https://future.utoronto.ca/pearson/",
-   "ver": "",
-   "st": "unknown",
+   "ver": "2026-12-08",
+   "st": "closed",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "university"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "94b1cbe37e5b"
@@ -1071,8 +1155,8 @@
     "el": "For young African graduates, postgraduate study in South Africa; leadership and commitment."
    },
    "w": {
-    "fr": "Souvent d'avril à septembre",
-    "en": "Usually April to September"
+    "fr": "Candidatures du 9 mars au 14 avril 2027",
+    "en": "Applications from 9 March to 14 April 2027"
    },
    "docs": [
     "cv",
@@ -1082,15 +1166,19 @@
     "passport"
    ],
    "url": "https://www.mandelarhodes.org",
-   "ver": "",
-   "st": "unknown",
-   "dl": null,
+   "ver": "2026-12-08",
+   "st": "upcoming",
+   "dl": "2027-04-14",
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "foundation"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "329eb48f485e"
@@ -1124,8 +1212,8 @@
     "el": "Institutes cover specific fields (sciences, governance and humanities, water and energy…)."
    },
    "w": {
-    "fr": "Variable, souvent début d'année",
-    "en": "Varies, often early in the year"
+    "fr": "Aucune date limite trouvée à ce jour",
+    "en": "No deadline found so far"
    },
    "docs": [
     "cv",
@@ -1138,15 +1226,19 @@
     "birth"
    ],
    "url": "https://pau-au.africa",
-   "ver": "",
+   "ver": "2026-12-08",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "full",
+    "by": "org"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "1729551caba1"
@@ -1154,7 +1246,7 @@
   },
   {
    "id": "hol",
-   "n": "Holland Scholarship",
+   "n": "NL Scholarship (ex-Holland Scholarship)",
    "c": "NL",
    "dest": [
     "NL"
@@ -1175,8 +1267,8 @@
     "el": "For students from outside the European Economic Area; apply through your chosen university."
    },
    "w": {
-    "fr": "Souvent février–mai",
-    "en": "Usually February–May"
+    "fr": "Pas de date nationale unique : chaque établissement fixe la sienne",
+    "en": "No single national date: each institution sets its own"
    },
    "docs": [
     "inst",
@@ -1185,15 +1277,19 @@
     "passport"
    ],
    "url": "https://www.studyinnl.org",
-   "ver": "",
+   "ver": "2026-12-08",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
+   "fin": {
+    "t": "partial",
+    "by": "university"
+   },
    "chk": {
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
+    "last": "2026-12-11",
     "erreur": "",
     "lisible": true,
     "hash": "d0954a834397"
