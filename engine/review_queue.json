@@ -75,7 +75,7 @@
   "id": "ru",
   "nom": "Bourse du gouvernement russe (quotas)",
   "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 12 jours ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)).",
+  "detail": "La page officielle ne répond plus depuis 13 jours ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)).",
   "cle": "",
   "depuis": "2026-12-09"
  },
