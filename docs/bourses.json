@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-13T07:11:13Z"
+  "maj": "2026-12-13T10:22:25Z"
  },
  "bourses": [
   {
@@ -52,8 +52,8 @@
     "by": "state"
    },
    "chk": {
-    "fails": 0,
-    "erreur": "",
+    "fails": 1,
+    "erreur": "HTTP 412",
     "ok": true,
     "blocked": false,
     "last": "2026-12-13",
@@ -264,9 +264,9 @@
    "chk": {
     "ok": true,
     "fails": 1,
-    "blocked": false,
+    "blocked": true,
     "last": "2026-12-12",
-    "erreur": "timed out",
+    "erreur": "HTTP 403",
     "lisible": true,
     "hash": "f199c2d3214f"
    }
@@ -322,7 +322,7 @@
     "last": "2026-12-13",
     "erreur": "",
     "lisible": true,
-    "hash": "853f5b119bf0"
+    "hash": "0a2c33d9a630"
    }
   },
   {
@@ -595,12 +595,12 @@
    },
    "chk": {
     "ok": true,
-    "fails": 1,
+    "fails": 0,
     "blocked": false,
-    "last": "2026-12-12",
-    "erreur": "timed out",
+    "last": "2026-12-13",
+    "erreur": "",
     "lisible": true,
-    "hash": "43953b846085"
+    "hash": "87074a1c13b1"
    }
   },
   {
@@ -976,7 +976,7 @@
     "by": "state"
    },
    "chk": {
-    "fails": 11,
+    "fails": 12,
     "erreur": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
     "ok": false
    }

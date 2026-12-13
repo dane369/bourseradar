@@ -1,9 +1,9 @@
 # Rapport de veille BourseRadar
 
-Dernière exécution : 2026-12-13T07:11:13Z
+Dernière exécution : 2026-12-13T10:22:25Z
 
 - Bourses suivies : 24
-- Pages officielles lues : 21 sur 24 (0 bloquées, 3 en échec)
+- Pages officielles lues : 21 sur 24 (1 bloquées, 2 en échec)
 - Revérifiées automatiquement aujourd'hui : 0
 
 ## À revoir (11)
@@ -18,13 +18,17 @@ Dernière exécution : 2026-12-13T07:11:13Z
 | Swedish Institute Scholarships for Global Professionals | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
 | Mastercard Foundation Scholars Program | Frais mentionnés | La page parle de frais de candidature : « directly for more information. How much does the application fee cost? The Mastercard Foundation Scholars Program is managed ». | 2026-12-07 |
 | Gates Cambridge Scholarship | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
-| Bourse du gouvernement russe (quotas) | Lien officiel mort | La page officielle ne répond plus depuis 11 jours ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)). | 2026-12-09 |
+| Bourse du gouvernement russe (quotas) | Lien officiel mort | La page officielle ne répond plus depuis 12 jours ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)). | 2026-12-09 |
 | Bourses AMCI (Maroc) | Jamais vérifiée | Cette fiche n'a jamais été vérifiée sur le site officiel. | 2026-12-07 |
 | Mandela Rhodes Scholarship | Date limite à contrôler | La date limite enregistrée (14/04/2027) n'apparaît plus sur la page officielle. | 2026-12-12 |
 
 ## Changements automatiques du jour
 
 Aucun.
+
+## Sites qui bloquent le robot (à ouvrir à la main de temps en temps)
+
+- DAAD Scholarships
 
 ## Nouvelles pistes
 
