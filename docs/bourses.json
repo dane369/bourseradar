@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-13T10:31:11Z"
+  "maj": "2026-12-13T14:51:15Z"
  },
  "bourses": [
   {
@@ -52,9 +52,9 @@
     "by": "state"
    },
    "chk": {
-    "fails": 2,
+    "fails": 3,
     "erreur": "HTTP 412",
-    "ok": true,
+    "ok": false,
     "blocked": false,
     "last": "2026-12-13",
     "lisible": true,
@@ -263,10 +263,10 @@
    },
    "chk": {
     "ok": true,
-    "fails": 1,
-    "blocked": true,
-    "last": "2026-12-12",
-    "erreur": "HTTP 403",
+    "fails": 0,
+    "blocked": false,
+    "last": "2026-12-13",
+    "erreur": "",
     "lisible": true,
     "hash": "f199c2d3214f"
    }
@@ -322,7 +322,7 @@
     "last": "2026-12-13",
     "erreur": "",
     "lisible": true,
-    "hash": "0a2c33d9a630"
+    "hash": "853f5b119bf0"
    }
   },
   {
@@ -976,7 +976,7 @@
     "by": "state"
    },
    "chk": {
-    "fails": 13,
+    "fails": 14,
     "erreur": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
     "ok": false
    }
