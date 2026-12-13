@@ -287,16 +287,16 @@
     "all"
    ],
    "fr": {
-    "cov": "Frais d'études, logement, allocation mensuelle, assurance, billet d'avion et année de langue turque.",
-    "el": "Ouvert à de nombreux pays ; sélection sur dossier puis entretien."
+    "cov": "Frais d'études, logement, allocation mensuelle (6 500 TL en licence, 9 500 TL en master, 13 000 TL en doctorat, appel 2026), assurance santé, un aller-retour en avion et une année de turc.",
+    "el": "Ouvert à de nombreux pays ; sélection sur dossier puis entretien, jusqu'à 3 programmes au choix. Des limites d'âge existent selon le niveau : elles sont précisées dans l'appel."
    },
    "en": {
-    "cov": "Tuition, housing, monthly stipend, insurance, flight and a Turkish language year.",
-    "el": "Open to many countries; selection on file then interview."
+    "cov": "Tuition, housing, monthly stipend (TL 6,500 for bachelor, 9,500 for master, 13,000 for PhD, 2026 call), health insurance, one round-trip flight and a Turkish language year.",
+    "el": "Open to many countries; selection on file then interview, up to 3 programmes of your choice. Age limits apply depending on the level: they are set out in the call."
    },
    "w": {
-    "fr": "Souvent janvier–février",
-    "en": "Usually January–February"
+    "fr": "Appel 2027 pas encore publié ; l'appel 2026 allait du 10 janvier au 20 février 2026",
+    "en": "2027 call not yet published; the 2026 call ran from 10 January to 20 February 2026"
    },
    "docs": [
     "passport",
@@ -307,7 +307,7 @@
     "project"
    ],
    "url": "https://turkiyeburslari.gov.tr",
-   "ver": "",
+   "ver": "2026-12-13",
    "st": "unknown",
    "dl": null,
    "cmr": "check",
@@ -620,15 +620,15 @@
    ],
    "fr": {
     "cov": "Frais d'études, allocation mensuelle et billet d'avion.",
-    "el": "Voie ambassade : sélection sur dossier, examens et entretien ; limites d'âge selon le programme."
+    "el": "Voie ambassade du Japon à Yaoundé (Cameroun, Tchad, Centrafrique). Trois catégories : licence ou école technique (après le Bac), master recherche (après la licence), doctorat (après le master 2). Moyenne minimale de 14/20. Présélection sur dossier puis examen écrit à l'ambassade ; limites d'âge selon le programme."
    },
    "en": {
     "cov": "Tuition, monthly allowance and flight.",
-    "el": "Embassy route: selection on file, exams and interview; age limits depend on the programme."
+    "el": "Embassy of Japan in Yaoundé route (Cameroon, Chad, Central African Republic). Three categories: undergraduate or college of technology (after the Baccalauréat), research master (after a bachelor's), PhD (after a master's). Minimum average of 14/20. File pre-selection then a written exam at the embassy; age limits depend on the programme."
    },
    "w": {
-    "fr": "Voie ambassade : souvent d'avril à juin",
-    "en": "Embassy route: often April to June"
+    "fr": "Dernier appel (Ambassade du Japon à Yaoundé) clos le 25 mai 2026 ; le suivant n'est pas publié, il tombe en général en avril–mai",
+    "en": "Last call (Embassy of Japan in Yaoundé) closed on 25 May 2026; the next one is not published, it usually comes in April–May"
    },
    "docs": [
     "passport",
@@ -641,10 +641,10 @@
     "language"
    ],
    "url": "https://www.studyinjapan.go.jp/en/",
-   "ver": "",
-   "st": "unknown",
-   "dl": null,
-   "cmr": "check",
+   "ver": "2026-12-13",
+   "st": "closed",
+   "dl": "2026-05-25",
+   "cmr": "yes",
    "fin": {
     "t": "full",
     "by": "state"
@@ -730,15 +730,15 @@
    ],
    "fr": {
     "cov": "Frais d'études, allocation de vie, assurance et voyage.",
-    "el": "Profil de leader avec expérience professionnelle ; vérifie que ton pays est éligible."
+    "el": "Réservée aux ressortissants de 34 pays dont le Cameroun ne fait pas partie. La page officielle de SI n'a pas pu être lue lors de la vérification."
    },
    "en": {
     "cov": "Tuition, living allowance, insurance and travel.",
-    "el": "Leadership profile with work experience; check that your country is eligible."
+    "el": "Reserved for nationals of 34 countries that do not include Cameroon. SI's official page could not be read during the check."
    },
    "w": {
-    "fr": "Souvent d'octobre à décembre",
-    "en": "Usually October to December"
+    "fr": "Le Cameroun ne figure pas parmi les 34 pays éligibles (liste relayée par l'université de Karlstad)",
+    "en": "Cameroon is not among the 34 eligible countries (list relayed by Karlstad University)"
    },
    "docs": [
     "cv",
@@ -754,7 +754,7 @@
    "ver": "",
    "st": "unknown",
    "dl": null,
-   "cmr": "check",
+   "cmr": "no",
    "fin": {
     "t": "full",
     "by": "state"
@@ -948,15 +948,15 @@
    ],
    "fr": {
     "cov": "Études gratuites et allocation selon le programme.",
-    "el": "Candidature via la plateforme officielle. Vérifie l'actualité et les conseils de voyage avant de t'engager."
+    "el": "Candidature via la plateforme officielle. Selon la presse, l'agence Rossotrudnichestvo prévoit, à partir de 2027, de tenir compte des relations politiques avec le pays d'origine ; le mécanisme n'est pas publié. Vérifie l'actualité et les conseils de voyage avant de t'engager."
    },
    "en": {
     "cov": "Free tuition and allowance depending on the programme.",
-    "el": "Apply through the official platform. Check current news and travel advice before committing."
+    "el": "Apply through the official platform. According to press reports, the agency Rossotrudnichestvo plans, from 2027, to take political relations with the home country into account; the mechanism is not published. Check current news and travel advice before committing."
    },
    "w": {
-    "fr": "Souvent de novembre à février",
-    "en": "Usually November to February"
+    "fr": "Campagne 2026/27 ouverte dès septembre 2025 ; dates de la campagne 2027/28 non trouvées",
+    "en": "2026/27 campaign opened in September 2025; 2027/28 campaign dates not found"
    },
    "docs": [
     "passport",
@@ -998,15 +998,15 @@
    ],
    "fr": {
     "cov": "Allocation mensuelle et prise en charge des études selon le programme.",
-    "el": "Destinées aux étudiants africains ; candidature via l'ambassade du Maroc dans ton pays."
+    "el": "50 bourses offertes par le Maroc au gouvernement camerounais. Dossier déposé au MINESUP à Yaoundé (Direction de l'assistance et des œuvres universitaires), pas à l'ambassade. Âge : 17–20 ans pour l'université, 20–27 ans après la licence ; mention minimale Très Bien (médecine, prépa), Bien (ingénieur, pharmacie), Assez Bien (autres). Informations tirées de la presse camerounaise : communiqué officiel non retrouvé."
    },
    "en": {
     "cov": "Monthly allowance and study costs depending on the programme.",
-    "el": "For African students; apply through the Moroccan embassy in your country."
+    "el": "50 scholarships offered by Morocco to the Cameroonian government. File submitted to MINESUP in Yaoundé (Directorate of University Assistance and Services), not at the embassy. Age: 17–20 for university, 20–27 after a bachelor's; minimum grade Très Bien (medicine, prep classes), Bien (engineering, pharmacy), Assez Bien (others). Information taken from the Cameroonian press: official notice not found."
    },
    "w": {
-    "fr": "Variable, souvent l'été",
-    "en": "Varies, often in summer"
+    "fr": "Appel 2026/27 clos le 5 juin 2026 ; le suivant n'est pas publié",
+    "en": "2026/27 call closed on 5 June 2026; the next one is not published"
    },
    "docs": [
     "passport",
@@ -1018,8 +1018,8 @@
    ],
    "url": "https://www.amci.ma",
    "ver": "",
-   "st": "unknown",
-   "dl": null,
+   "st": "closed",
+   "dl": "2026-06-05",
    "cmr": "check",
    "fin": {
     "t": "varies",
