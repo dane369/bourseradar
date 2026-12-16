@@ -3,7 +3,7 @@
   "id": "csc",
   "nom": "Chinese Government Scholarship (CSC)",
   "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 5 jours (HTTP 412).",
+  "detail": "La page officielle ne répond plus depuis 6 jours (HTTP 412).",
   "cle": "",
   "depuis": "2026-12-13"
  },
@@ -58,10 +58,10 @@
  {
   "id": "ru",
   "nom": "Bourse du gouvernement russe (quotas)",
-  "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 16 jours ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)).",
+  "raison": "jamais_verifiee",
+  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
   "cle": "",
-  "depuis": "2026-12-09"
+  "depuis": "2026-12-16"
  },
  {
   "id": "ma",
