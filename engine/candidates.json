@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T05:49:26Z",
+ "maj": "2026-12-19T05:42:57Z",
  "candidats": [
   {
    "titre": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
@@ -420,6 +420,22 @@
    "limite": "2027-01-07",
    "statut": "nouveau",
    "vu": "2026-12-09"
+  },
+  {
+   "titre": "WiDS Scholarship and CGAI Fellowship 2027",
+   "lien": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
+   "source": "Opportunity Desk",
+   "publie": "2026-12-18",
+   "resume": "Deadline: December 31, 2026 Applications are open for the WiDS Scholarship and CGAI Fellowship 2027. The Annual WiDS Scholarship fund was established in 2006 with a mandate to encourage women to further their educational objectives and purs",
+   "score": 4,
+   "mots": [
+    "scholarship",
+    "fellowship",
+    "2027"
+   ],
+   "limite": "2026-12-31",
+   "statut": "nouveau",
+   "vu": "2026-12-19"
   }
  ]
 }

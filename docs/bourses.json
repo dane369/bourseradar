@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": 1,
-  "maj": "2026-12-18T05:49:21Z"
+  "maj": "2026-12-19T05:42:50Z"
  },
  "bourses": [
   {
@@ -52,7 +52,7 @@
     "by": "state"
    },
    "chk": {
-    "fails": 8,
+    "fails": 9,
     "erreur": "HTTP 412",
     "ok": false,
     "blocked": false,
@@ -107,7 +107,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "3fd9d9e90195"
@@ -158,7 +158,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "1694178f15f2"
@@ -210,7 +210,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "dd0d7bf8c728"
@@ -264,9 +264,9 @@
    "chk": {
     "ok": true,
     "fails": 0,
-    "blocked": false,
+    "blocked": true,
     "last": "2026-12-18",
-    "erreur": "",
+    "erreur": "HTTP 403",
     "lisible": true,
     "hash": "c47da73cf66b"
    }
@@ -319,10 +319,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
-    "hash": "853f5b119bf0"
+    "hash": "0a2c33d9a630"
    }
   },
   {
@@ -373,7 +373,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "7468d8ee728a"
@@ -428,10 +428,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
-    "hash": "c031e82b48cc"
+    "hash": "58841212a690"
    }
   },
   {
@@ -482,10 +482,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
-    "hash": "c031e82b48cc"
+    "hash": "58841212a690"
    }
   },
   {
@@ -540,7 +540,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "1d3836ddbc5f"
@@ -597,10 +597,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
-    "hash": "d3000024ab7c"
+    "hash": "2507aecc06aa"
    }
   },
   {
@@ -653,7 +653,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "bf2c9ff93bb6"
@@ -709,7 +709,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "53c4633e71c2"
@@ -763,7 +763,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "95ba5ff41243"
@@ -817,10 +817,10 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
-    "hash": "74011005b0ff"
+    "hash": "28839b96bc07"
    }
   },
   {
@@ -871,7 +871,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": false,
     "hash": ""
@@ -925,7 +925,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "630617313980"
@@ -980,7 +980,7 @@
     "erreur": "",
     "ok": true,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "lisible": true,
     "hash": "8007589fdaf3"
    }
@@ -1033,7 +1033,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "9b2ee4e83a62"
@@ -1084,7 +1084,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": false,
     "hash": ""
@@ -1135,7 +1135,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "94b1cbe37e5b"
@@ -1186,7 +1186,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "329eb48f485e"
@@ -1246,7 +1246,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "1729551caba1"
@@ -1297,7 +1297,7 @@
     "ok": true,
     "fails": 0,
     "blocked": false,
-    "last": "2026-12-18",
+    "last": "2026-12-19",
     "erreur": "",
     "lisible": true,
     "hash": "d0954a834397"
