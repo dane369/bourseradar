@@ -1,16 +1,16 @@
 # Rapport de veille BourseRadar
 
-Dernière exécution : 2026-12-19T05:42:50Z
+Dernière exécution : 2026-12-20T05:42:29Z
 
 - Bourses suivies : 24
-- Pages officielles lues : 22 sur 24 (1 bloquées, 1 en échec)
+- Pages officielles lues : 22 sur 24 (0 bloquées, 2 en échec)
 - Revérifiées automatiquement aujourd'hui : 0
 
 ## À revoir (10)
 
 | Bourse | Raison | Détail | Depuis |
 |---|---|---|---|
-| Chinese Government Scholarship (CSC) | Lien officiel mort | La page officielle ne répond plus depuis 9 jours (HTTP 412). | 2026-12-13 |
+| Chinese Government Scholarship (CSC) | Lien officiel mort | La page officielle ne répond plus depuis 10 jours (HTTP 412). | 2026-12-13 |
 | Chevening Scholarships | Nouvelle date détectée | Date limite détectée : 2027-07-08 (la page parle de candidatures ouvertes) — « ubilation when interview results are announced from mid-June onwards. 8 July 2027 Offer deadline If you are inv ». | 2026-12-07 |
 | Bourse d'excellence Eiffel | Date limite à contrôler | La date limite enregistrée (06/01/2027) n'apparaît plus sur la page officielle. | 2026-12-12 |
 | Bourses du gouvernement français (Campus France) | Date limite à contrôler | La date limite enregistrée (01/02/2027) n'apparaît plus sur la page officielle. | 2026-12-12 |
@@ -25,11 +25,7 @@ Dernière exécution : 2026-12-19T05:42:50Z
 
 Aucun.
 
-## Sites qui bloquent le robot (à ouvrir à la main de temps en temps)
-
-- DAAD Scholarships
-
 ## Nouvelles pistes
 
 - Flux lus : 3 sur 3
-- Nouvelles pistes aujourd'hui : 1 ; en attente de validation : 25
+- Nouvelles pistes aujourd'hui : 0 ; en attente de validation : 25
