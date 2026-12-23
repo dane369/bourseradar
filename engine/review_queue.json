@@ -3,7 +3,7 @@
   "id": "csc",
   "nom": "Chinese Government Scholarship (CSC)",
   "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 12 jours (HTTP 412).",
+  "detail": "La page officielle ne répond plus depuis 13 jours (HTTP 412).",
   "cle": "",
   "depuis": "2026-12-13"
  },
@@ -38,6 +38,14 @@
   "detail": "La date limite enregistrée (01/02/2027) n'apparaît plus sur la page officielle.",
   "cle": "2027-02-01",
   "depuis": "2026-12-12"
+ },
+ {
+  "id": "sh",
+  "nom": "Stipendium Hungaricum",
+  "raison": "nouvelle_date",
+  "detail": "Date limite détectée : 2027-02-01 (la page parle de candidatures ouvertes) — « Excellence Awardees News Contact Us Application Deadline Extended to 1 February 2027! Application Deadline Extende ».",
+  "cle": "2027-02-01",
+  "depuis": "2026-12-23"
  },
  {
   "id": "si",
