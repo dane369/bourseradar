@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T05:47:09Z",
+ "maj": "2026-12-27T05:49:26Z",
  "candidats": [
   {
    "titre": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
@@ -325,6 +325,39 @@
    "limite": "2026-12-31",
    "statut": "nouveau",
    "vu": "2026-12-11"
+  },
+  {
+   "titre": "The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)",
+   "lien": "https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028/",
+   "source": "Opportunities For Africans",
+   "publie": "2026-12-26",
+   "resume": "Application Deadline: Varying by Institutions Applications are now open for the 2027/2028 British Council Study UK GREAT Scholarships. GREAT Scholarships offer students from 19 countries the opportunity to have at…\nThe post The British Coun",
+   "score": 5,
+   "mots": [
+    "scholarship",
+    "postgraduate",
+    "2027",
+    "2028"
+   ],
+   "limite": "",
+   "statut": "nouveau",
+   "vu": "2026-12-27"
+  },
+  {
+   "titre": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+   "lien": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/",
+   "source": "Opportunities For Africans",
+   "publie": "2026-12-26",
+   "resume": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program. The PHEPRR Fellowship is a 6-month training program…\nThe post The Public H",
+   "score": 5,
+   "mots": [
+    "fellowship",
+    "fully funded",
+    "2027"
+   ],
+   "limite": "2027-01-31",
+   "statut": "nouveau",
+   "vu": "2026-12-27"
   },
   {
    "titre": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
