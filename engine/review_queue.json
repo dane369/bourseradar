@@ -3,7 +3,7 @@
   "id": "csc",
   "nom": "Chinese Government Scholarship (CSC)",
   "raison": "lien_mort",
-  "detail": "La page officielle ne répond plus depuis 22 jours (HTTP 412).",
+  "detail": "La page officielle ne répond plus depuis 23 jours (HTTP 412).",
   "cle": "",
   "depuis": "2026-12-13"
  },
@@ -54,6 +54,14 @@
   "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
   "cle": "",
   "depuis": "2026-12-07"
+ },
+ {
+  "id": "ru",
+  "nom": "Bourse du gouvernement russe (quotas)",
+  "raison": "jamais_verifiee",
+  "detail": "Cette fiche n'a jamais été vérifiée sur le site officiel.",
+  "cle": "",
+  "depuis": "2027-01-02"
  },
  {
   "id": "ma",
